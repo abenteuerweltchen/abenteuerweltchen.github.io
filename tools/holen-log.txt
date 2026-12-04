@@ -1,6 +1,9 @@
-OK weihnachtspost/src/cover.png 2866003
-OK weihnachtspost/src/items.png 4208613
-OK weihnachtspost/src/haeuser.png 4867447
-OK weihnachtspost/src/ausmalbild.png 2978452
-OK weihnachtspost/src/pia.png 1263318
-OK weihnachtspost/src/kruemel.png 707200
+OK weihnachtspost/audio/b1_2.mp3 240777
+OK weihnachtspost/audio/b1_4.mp3 516212
+OK weihnachtspost/audio/b2_2.mp3 407124
+OK weihnachtspost/audio/b3_2.mp3 425097
+OK weihnachtspost/audio/b4_2.mp3 632404
+OK weihnachtspost/audio/b5_2.mp3 546723
+OK weihnachtspost/audio/b6_1.mp3 369090
+OK weihnachtspost/audio/b6_3.mp3 147572
+OK weihnachtspost/audio/b6_4.mp3 145064

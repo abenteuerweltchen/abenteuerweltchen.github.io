@@ -1,0 +1,190 @@
+{
+ "id": "weihnachtspost",
+ "titel": "Pias Weihnachtspost",
+ "untertitel": "Die Mini-Weihnachts-Schatzsuche mit Spatz Pia",
+ "voices": {
+  "P": {
+   "id": "1wGZFfkTB5SqH9ePvbjQ",
+   "name": "Spatz Pia",
+   "img": "pia"
+  },
+  "K": {
+   "id": "31liCzHvFCz4I8zVUWyC",
+   "name": "Maus Krümel",
+   "img": "kruemel"
+  }
+ },
+ "theme_color": "#b23a32",
+ "cover_alt": "Spatz Pia mit Posttasche am verschneiten Briefkasten",
+ "karte": "Pias Post-Karte",
+ "figuren": "Spatz Pia (und Maus Krümel)",
+ "finale": "Die Weihnachtspost ist fertig! Frohe Weihnachten, liebe Oma, lieber Opa! ✉️",
+ "confetti": [
+  "#b23a32",
+  "#e9b949",
+  "#3f7a52",
+  "#f4e3c3",
+  "#d97b4f"
+ ],
+ "gas": "",
+ "qr_farbe": "#b8402f",
+ "ohne_anleitung": true,
+ "pdf_prefix": "Pias-Weihnachtspost_",
+ "botschaften": [
+  {
+   "nr": 1,
+   "seite": 3,
+   "wer": "P",
+   "bild": "pia",
+   "titel": "Spatzen-Training",
+   "aufgabe": "Aufwärmen wie ein Postspatz, dann die Briefe in Pias Postsack zählen.",
+   "teile": [
+    {
+     "v": "P",
+     "p": true,
+     "t": "[cheerful] Hallo {NAME}! Hier spricht Pia, der Spatz!"
+    },
+    {
+     "v": "P",
+     "t": "Vielleicht kennst du mich schon aus Krümels Weihnachtsbäckerei. Weißt du was? Wir Spatzen fliegen im Winter nicht in den warmen Süden. Wir bleiben einfach hier! Und weil ich im Advent so gern helfe, helfe ich am Postamt beim Verteilen der Weihnachtspost."
+    },
+    {
+     "v": "P",
+     "p": true,
+     "t": "Und heute brauche ich dich, {NAME}! Wir zwei bereiten eine ganz besondere Weihnachtspost für Oma und Opa vor."
+    },
+    {
+     "v": "P",
+     "t": "[excited] Aber zuerst wärmen wir uns auf, wie echte Postspatzen! Flattere zehnmal ganz kräftig mit den Armen. Eins, zwei, drei … weiter so! Und jetzt hüpf auf einem Bein, so wie ich auf dem Fensterbrett. [laughs] Super! Jetzt schau auf dein Blatt: In meinem Postsack stecken ganz viele Briefe. Zähl sie und kreise die richtige Zahl ein. Dann bekommst du deine erste Briefmarke, und die Pfeile zeigen dir den Weg zur nächsten Station!"
+    }
+   ],
+   "qr": {
+    "x": 722.25,
+    "y": 454.75
+   }
+  },
+  {
+   "nr": 2,
+   "seite": 4,
+   "wer": "P",
+   "bild": "haus",
+   "titel": "Die richtige Adresse",
+   "aufgabe": "Jeden Brief mit dem Haus verbinden, das das gleiche Zeichen hat.",
+   "teile": [
+    {
+     "v": "P",
+     "p": true,
+     "t": "Toll gezählt, {NAME}!"
+    },
+    {
+     "v": "P",
+     "t": "Jetzt verrate ich dir ein Geheimnis der Post: Jeder Brief braucht eine Adresse. Da steht drauf, wer ihn bekommen soll, in welcher Straße und in welchem Haus. Nur so weiß der Postbote, wo er ihn einwerfen muss. Auf meinen Briefen ist heute statt der Adresse ein Zeichen: ein Kreis, ein Dreieck, ein Viereck oder ein Herz. Schau genau hin: Welcher Brief gehört zu welchem Haus? Verbinde sie mit einer Linie!"
+    }
+   ],
+   "qr": {
+    "x": 722.25,
+    "y": 454.75
+   }
+  },
+  {
+   "nr": 3,
+   "seite": 5,
+   "wer": "P",
+   "bild": "paket",
+   "titel": "Paket packen",
+   "aufgabe": "Drei Dinge merken, die ins Weihnachtspaket kommen, und einkreisen.",
+   "teile": [
+    {
+     "v": "P",
+     "p": true,
+     "t": "Kannst du dir drei Dinge merken, {NAME}?"
+    },
+    {
+     "v": "P",
+     "t": "Wir packen jetzt ein Weihnachtspaket für Oma und Opa! Hör ganz genau zu. Erstens: Plätzchen. Zweitens: warme Wollsocken. Drittens: eine Kerze. [whispers] Plätzchen, Socken, Kerze. Und jetzt mach dich ganz klein, wie ein Paket … und spring hoch! Schau auf dein Blatt und kreise die drei Dinge ein. Aber Vorsicht: Da sind auch Sachen dabei, die gar nicht ins Weihnachtspaket gehören!"
+    }
+   ],
+   "qr": {
+    "x": 722.25,
+    "y": 454.75
+   }
+  },
+  {
+   "nr": 4,
+   "seite": 6,
+   "wer": "P",
+   "bild": "schneemann",
+   "titel": "Schneemann-Stopp",
+   "aufgabe": "Schneemann-Stopp tanzen, dann den Weg vom Postamt zu Oma und Opa malen.",
+   "teile": [
+    {
+     "v": "P",
+     "p": true,
+     "t": "{NAME}, du bist ein echtes Post-Talent!"
+    },
+    {
+     "v": "P",
+     "t": "Jetzt muss das Paket zu Oma und Opa. Weißt du, wie das geht? Zuerst kommt es in ein großes Paketzentrum. Dort werden ganz viele Pakete sortiert. Dann fährt ein Lastwagen durch die Nacht, und am nächsten Tag bringt der Paketbote es bis an die Haustür. Aber erst wärmen wir uns noch mal auf! Wir spielen Schneemann-Stopp: Ein Erwachsener macht Musik an. Solange die Musik läuft, tanzt du wild herum. Wenn die Musik stoppt, erstarrst du wie ein Schneemann. Keine Bewegung! [laughs] Danach hilfst du dem Paket auf deinem Blatt: Male den Weg vom Postamt bis zum Haus von Oma und Opa."
+    }
+   ],
+   "qr": {
+    "x": 722.25,
+    "y": 454.75
+   }
+  },
+  {
+   "nr": 5,
+   "seite": 7,
+   "wer": "P",
+   "bild": "briefkasten",
+   "titel": "Ab in den Briefkasten",
+   "aufgabe": "Die vier Briefmarken auf die passenden Felder legen und ganz laut grüßen.",
+   "teile": [
+    {
+     "v": "P",
+     "p": true,
+     "t": "Du hast es fast geschafft, {NAME}!"
+    },
+    {
+     "v": "P",
+     "t": "Schau mal, wie viele Briefmarken du schon gesammelt hast: Stern, Herz, Tannenbaum und Glocke! Auf deinem Blatt ist ein großer Briefkasten. Leg jede Briefmarke auf das Feld mit der gleichen Form. Wenn alle vier an ihrem Platz sind, rufen wir zusammen, so laut wir können: Frohe Weihnachten, Oma und Opa! Bereit? Eins, zwei, drei: [shouting] Frohe Weihnachten, Oma und Opa! [laughs] Wow, das haben die bestimmt gehört! Und jetzt folge dem letzten Pfeil. Dort wartet eine Überraschung auf dich!"
+    }
+   ],
+   "qr": {
+    "x": 722.25,
+    "y": 454.75
+   }
+  },
+  {
+   "nr": 6,
+   "seite": 8,
+   "wer": "P",
+   "bild": "brief",
+   "titel": "Deine Weihnachtspost",
+   "aufgabe": "Das Bild bunt anmalen, einen Gruß dazuschreiben und an Oma und Opa schicken.",
+   "teile": [
+    {
+     "v": "P",
+     "t": "[excited] Du hast sie gefunden: deine eigene Weihnachtspost! Das Bild darfst du ganz bunt anmalen. Daneben ist Platz für einen Gruß: Male etwas Schönes oder schreib deinen Namen. Dann faltet ihr das Blatt, steckt es in einen Umschlag, schreibt die Adresse von Oma und Opa drauf und klebt eine echte Briefmarke auf. Ab in den Briefkasten, und in ein paar Tagen freuen sich Oma und Opa riesig!"
+    },
+    {
+     "v": "P",
+     "p": true,
+     "t": "Danke, {NAME}! Du warst {der beste Weihnachtspost-Helfer|die beste Weihnachtspost-Helferin}, {den|die} ich je hatte!"
+    },
+    {
+     "v": "K",
+     "t": "[breathless] Pia! Piiia! Da bist du ja! Die Plätzchen sind gleich fertig, und ich brauche dringend Hilfe in meiner Weihnachtsbäckerei!"
+    },
+    {
+     "v": "P",
+     "t": "[laughs] Oh, das ist Krümel, die kleine Hausmaus! Das ist aber eine ganz andere Geschichte. Frohe Weihnachten! Tschüss!"
+    }
+   ],
+   "qr": {
+    "x": 720.75,
+    "y": 22.5
+   }
+  }
+ ]
+}

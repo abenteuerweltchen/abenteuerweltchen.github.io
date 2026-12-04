@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#5b3a29">
+<title>Mission Ponyhof – Stallfunk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DynaPuff:wght@500;600&family=Nunito:wght@500;700;800&family=Raleway:wght@500;700&display=swap">
+<link rel="icon" href="img/minka.png">
+<style>
+:root{
+  /* Website Abenteuerweltchen */
+  --bg:#fbfaf7; --cream:#f6f3ee; --cream2:#ede7dd; --text:#5a524e; --muted:#7d716a;
+  --sage:#adc9b6; --sage-d:#86ad93; --rose:#e6a994; --rose-d:#d98a70; --honey:#ecc98f; --honey-d:#e2b162;
+  --seafoam:#b6d1d1; --cta:#6f6660;
+  /* Schatzsuche / Mission */
+  --navy:#5b3a29; --navy2:#7a4b33; --slate:#4c677c; --paper:#fcf5e9; --moon:#fff3da; --red:#d9534a; --ok:#6bbf8a;
+  --r:22px; --shadow:0 10px 30px -12px rgba(35,52,92,.35);
+  --display:"DynaPuff",system-ui,sans-serif; --body:"Nunito",system-ui,sans-serif; --soft:"Raleway",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--text);font-family:var(--body);font-size:17px;line-height:1.5;
+  padding:0 max(16px,env(safe-area-inset-right)) 40px max(16px,env(safe-area-inset-left));-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
+img{display:block;max-width:100%}
+.wrap{max-width:560px;margin:0 auto}
+header.top{display:flex;align-items:center;justify-content:space-between;padding:14px 0 10px}
+.brand{font-family:var(--display);font-weight:600;color:var(--slate);font-size:18px;letter-spacing:.2px;text-decoration:none}
+.brand span{color:var(--rose-d)}
+.seg{display:flex;background:var(--cream2);border-radius:999px;padding:4px}
+.seg button{padding:7px 14px;border-radius:999px;font-weight:800;font-size:14px;color:var(--muted)}
+.seg button[aria-pressed=true]{background:#fff;color:var(--slate);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+
+/* Hero */
+.hero{position:relative;border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);aspect-ratio:3/2;background:var(--navy)}
+.hero img{width:100%;height:100%;object-fit:cover}
+.hero .badge{position:absolute;left:12px;top:12px;right:12px;background:rgba(74,46,28,.72);backdrop-filter:blur(4px);
+  color:var(--moon);border-radius:18px;padding:10px 14px}
+.hero h1{margin:0;font-family:var(--display);font-weight:600;font-size:clamp(22px,6vw,30px);line-height:1.1;letter-spacing:.5px}
+.hero p{margin:2px 0 0;font-family:var(--soft);font-weight:700;font-size:14px;opacity:.95}
+
+/* Funkgerät */
+.radio{margin-top:14px;position:relative;z-index:2;background:linear-gradient(180deg,var(--navy2),var(--navy));
+  border-radius:28px;padding:18px 18px 20px;color:var(--moon);box-shadow:var(--shadow);overflow:hidden}
+.radio::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.55;
+  background-image:radial-gradient(1px 1px at 12% 20%,#fff 50%,transparent 51%),radial-gradient(1.5px 1.5px at 82% 12%,#fff 50%,transparent 51%),
+  radial-gradient(1px 1px at 60% 34%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 90% 70%,#fff 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 22% 86%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 45% 94%,#fff 50%,transparent 51%)}
+.antenna{position:absolute;right:34px;top:-40px;width:10px;height:58px;background:var(--slate);border-radius:6px}
+.rtop{display:flex;align-items:center;gap:12px;position:relative}
+.speaker{width:74px;height:74px;border-radius:50%;background:var(--paper);flex:none;overflow:hidden;border:4px solid var(--honey);position:relative}
+.speaker img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.speaker.talk{animation:talk 1s ease-in-out infinite}
+@keyframes talk{50%{box-shadow:0 0 0 8px rgba(236,201,143,.25)}}
+.rmeta{min-width:0}
+.rmeta .kicker{font-family:var(--soft);font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:1.2px;color:var(--honey)}
+.rmeta h2{margin:2px 0 0;font-family:var(--display);font-weight:600;font-size:22px;line-height:1.15;color:#fff}
+.rmeta .who{font-size:14px;color:#f1dcc4}
+.screen{margin:16px 0 4px;background:#3d2619;border-radius:16px;padding:12px 14px;position:relative;border:2px solid #8a5a3c}
+.wave{display:flex;align-items:center;gap:3px;height:34px}
+.wave i{flex:1;background:var(--sage);border-radius:3px;height:20%;opacity:.5;transition:height .15s}
+.playing .wave i{animation:bars 1s ease-in-out infinite;opacity:1}
+@keyframes bars{0%,100%{height:15%}50%{height:90%}}
+.status{display:flex;justify-content:space-between;font-size:13px;color:#e3c9aa;margin-top:6px;font-weight:700}
+.bar{height:8px;border-radius:9px;background:#6b4630;margin-top:8px;overflow:hidden;cursor:pointer}
+.bar>div{height:100%;width:0;background:linear-gradient(90deg,var(--honey),var(--rose));border-radius:9px}
+.controls{display:flex;align-items:center;justify-content:center;gap:22px;margin-top:16px;position:relative}
+.big{width:112px;height:112px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#f6dcab,var(--honey) 55%,var(--honey-d));
+  box-shadow:0 8px 0 #b98a3e,0 14px 24px rgba(0,0,0,.35);display:grid;place-items:center;transition:transform .08s}
+.big:active{transform:translateY(5px);box-shadow:0 3px 0 #b98a3e,0 8px 16px rgba(0,0,0,.35)}
+.big svg{width:46px;height:46px;fill:var(--navy)}
+.small{width:54px;height:54px;border-radius:50%;background:#8a5a3c;display:grid;place-items:center;color:#fff;font-weight:800;font-size:13px}
+.small svg{width:24px;height:24px;fill:#fff}
+.hint{text-align:center;font-family:var(--soft);font-weight:700;font-size:14px;color:#f1dcc4;margin:14px 0 0;position:relative}
+.next{display:none;margin:16px auto 0;background:var(--sage);color:var(--navy);font-weight:800;padding:12px 20px;border-radius:999px;position:relative}
+.next.show{display:block}
+.txt{position:relative;margin-top:14px;background:#fffaf0;color:#4a2e1c;border-radius:16px;padding:12px 14px;font-size:15.5px;line-height:1.5}
+.txt b{display:block;font-family:var(--soft);font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#a0643f;margin-bottom:4px}
+
+/* Stationen */
+h3.sec{font-family:var(--display);font-weight:600;color:var(--slate);font-size:20px;margin:28px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.tile{background:#fff;border:2px solid var(--cream2);border-radius:18px;padding:8px 4px 8px;text-align:center;position:relative}
+.tile .n{font-family:var(--display);font-weight:600;font-size:20px;color:var(--slate);line-height:1.1}
+.tile .t{font-size:11px;font-weight:800;color:var(--muted);line-height:1.15;margin-top:2px}
+.tile img{width:40px;height:40px;border-radius:50%;margin:4px auto 0;object-fit:cover;object-position:50% 18%;background:var(--paper)}
+.tile[aria-current=true]{border-color:var(--honey-d);background:#fff8ea}
+.tile.done::after{content:"✓";position:absolute;right:6px;top:4px;background:var(--sage-d);color:#fff;width:20px;height:20px;border-radius:50%;
+  font-size:13px;font-weight:800;display:grid;place-items:center}
+.tile.big2{grid-column:1/-1;display:flex;align-items:center;justify-content:center;gap:14px;text-align:left}
+.tile.big2 img{margin:0;width:48px;height:48px}
+
+/* Kiko */
+.kiko{margin-top:22px;background:#fff;border:2px dashed var(--honey);border-radius:var(--r);padding:14px;display:flex;align-items:center;gap:14px}
+.kiko img{width:72px;height:72px;object-fit:contain;flex:none}
+.kiko b{font-family:var(--display);font-weight:600;color:var(--slate);font-size:17px}
+.kiko .row{display:flex;align-items:center;gap:10px;margin-top:6px}
+.kiko .cnt{font-family:var(--display);font-size:28px;color:var(--rose-d);min-width:30px;text-align:center}
+.kiko button{width:40px;height:40px;border-radius:50%;background:var(--cream2);font-weight:800;font-size:20px;color:var(--slate)}
+.kiko button.plus{background:var(--honey)}
+
+/* Eltern */
+.panel{background:#fff;border-radius:var(--r);padding:18px;border:1px solid var(--cream2)}
+.panel h2{font-family:var(--display);font-weight:600;color:var(--slate);margin:0 0 6px;font-size:22px}
+.panel p{margin:6px 0}
+.steps{margin:10px 0 0;padding:0;list-style:none;counter-reset:s}
+.steps li{position:relative;padding:0 0 10px 38px}
+.steps li::before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;
+  background:var(--sage);color:var(--navy);font-weight:800;display:grid;place-items:center;font-size:14px}
+.list{margin-top:14px;display:grid;gap:10px}
+.item{background:#fff;border:1px solid var(--cream2);border-radius:18px;padding:12px;display:flex;gap:12px;align-items:flex-start}
+.item img{width:48px;height:48px;border-radius:50%;object-fit:cover;object-position:50% 18%;background:var(--paper);flex:none}
+.item h4{margin:0;font-family:var(--display);font-weight:600;color:var(--slate);font-size:16px}
+.item .meta{font-size:13px;color:var(--muted);font-weight:700}
+.item p{margin:4px 0 0;font-size:14.5px}
+.item button{margin-left:auto;flex:none;width:44px;height:44px;border-radius:50%;background:var(--honey);display:grid;place-items:center}
+.item button svg{width:20px;height:20px;fill:var(--navy)}
+.tip{background:var(--cream);border-radius:16px;padding:12px 14px;margin-top:14px;font-size:15px}
+footer{margin:34px 0 0;text-align:center;font-size:13px;color:var(--muted)}
+footer a{color:var(--slate)}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="https://abenteuerweltchen.de" target="_blank" rel="noopener">Abenteuer<span>weltchen</span></a>
+    <div class="seg" role="group" aria-label="Ansicht">
+      <button id="vKind" aria-pressed="true">Kind</button>
+      <button id="vEltern" aria-pressed="false">Eltern</button>
+    </div>
+  </header>
+
+  <main id="kind">
+    <div class="hero">
+      <img src="img/cover.jpg" alt="Leni, Dr. Paula, Tom, Pony Flocke und Katze Minka auf dem Ponyhof">
+      <div class="badge"><h1>Mission Ponyhof</h1><p id="forName">Dein Pferdeführerschein</p></div>
+    </div>
+
+    <section class="radio" id="radio" aria-label="Stallfunk">
+            <div class="rtop">
+        <div class="speaker" id="speaker"><img id="spImg" src="img/leni.png" alt=""></div>
+        <div class="rmeta">
+          <div class="kicker" id="kicker">Funkspruch · Start</div>
+          <h2 id="title">Willkommen auf dem Ponyhof</h2>
+          <div class="who" id="who">Reitlehrerin Leni · Reitplatz</div>
+        </div>
+      </div>
+      <div class="screen">
+        <div class="wave" aria-hidden="true" id="wave"></div>
+        <div class="bar" id="bar"><div id="prog"></div></div>
+        <div class="status"><span id="state">Bereit zum Empfang</span><span id="time">0:00</span></div>
+      </div>
+      <div class="controls">
+        <button class="small" id="back" aria-label="10 Sekunden zurück"><svg viewBox="0 0 24 24"><path d="M12 5V2L7 6l5 4V7a6 6 0 1 1-6 6H4a8 8 0 1 0 8-8z"/></svg></button>
+        <button class="big" id="play" aria-label="Abspielen"><svg viewBox="0 0 24 24" id="playIco"><path d="M8 5v14l11-7z"/></svg></button>
+        <button class="small" id="again" aria-label="Von vorne">Neu</button>
+      </div>
+      <p class="hint" id="hint">Drück den gelben Knopf und hör gut zu!</p>
+      <div class="txt" id="txt" hidden></div>
+      <button class="next" id="next">Weiter zur nächsten Seite →</button>
+    </section>
+
+    <h3 class="sec">Deine Stationen</h3>
+    <div class="grid" id="grid"></div>
+
+    <div class="kiko">
+      <img src="img/minka.png" alt="Stallkatze Minka">
+      <div>
+        <b>Wie oft hast du Minka gefunden?</b>
+        <div class="row"><button id="kMinus" aria-label="weniger">−</button><span class="cnt" id="kCnt">0</span><button class="plus" id="kPlus" aria-label="mehr">+</button></div>
+      </div>
+    </div>
+  </main>
+
+  <main id="eltern" hidden>
+    <div class="panel">
+      <h2>So funktioniert der Stallfunk</h2>
+      <p>Ihr Kind hilft in 17 Funksprüchen einen Tag lang auf dem Ponyhof und macht den Pferdeführerschein, mit echtem Pferdewissen und ganz ohne Zauberei.</p>
+      <ol class="steps">
+        <li>Auf jeder Seite des Heftes ist ein QR-Code. Scannen Sie ihn mit der Handy-Kamera.</li>
+        <li>Ihr Kind drückt den großen gelben Knopf und hört den Funkspruch (ca. 1 Minute).</li>
+        <li>Am Ende heißt es „Drück jetzt auf Pause“ – dann wird gemalt, gezählt und gerätselt.</li>
+        <li>Danach geht es mit „Weiter“ oder dem nächsten QR-Code zur nächsten Seite.</li>
+      </ol>
+      <div class="tip">💡 <b>Tipp:</b> Ein bis zwei Stationen pro Tag reichen völlig – so bleibt die Spannung bis zur Urkunde. Auf jeder Aufgabenseite versteckt sich Stallkatze Minka.</div>
+      <p id="pName" class="tip" hidden></p>
+    </div>
+    <h3 class="sec">Alle Funksprüche</h3>
+    <div class="list" id="list"></div>
+  </main>
+
+  <footer>Ein Abenteuer von <a href="https://abenteuerweltchen.de" target="_blank" rel="noopener">abenteuerweltchen.de</a></footer>
+</div>
+
+<audio id="au" preload="auto" playsinline></audio>
+<script>
+const CREW={"leni": {"name": "Reitlehrerin Leni", "role": "Reitplatz", "img": "img/leni.png"}, "paula": {"name": "Tierärztin Dr. Paula", "role": "Tierarzt-Praxis", "img": "img/paula.png"}, "tom": {"name": "Stallmeister Tom", "role": "Stall", "img": "img/tom.png"}};
+const ST=[
+ {
+  "id": "s00",
+  "p": 1,
+  "who": "leni",
+  "t": "Willkommen auf dem Ponyhof",
+  "k": "Start",
+  "task": "Leni begrüßt Ihr Kind, stellt Dr. Paula, Tom, Pony Flocke und Stallkatze Minka vor. Stifte bereitlegen: Bleistift, Rot, Blau, Gelb, Grün, Braun.",
+  "o": "Stallfunk an {name}! Hallo {name}, hier spricht Leni, die Reitlehrerin vom Ponyhof. Schön, dass du da bist!",
+  "b": "Heute machst du deinen Pferdeführerschein. Dafür hilfst du einen ganzen Tag bei uns im Stall. Du bist nicht allein: Doktor Paula ist unsere Tierärztin, sie weiß alles über gesunde Ponys. Tom ist der Stallmeister, er kümmert sich um Futter und Hufe. Und dann ist da noch Flocke, unser kleines Pony mit der hellen Mähne. Flocke freut sich schon auf dich. Ach ja: Unsere Stallkatze Minka versteckt sich auf jeder Seite. Findest du sie? Hol dir jetzt deine Stifte: einen Bleistift und Rot, Blau, Gelb, Grün und Braun.",
+  "c": "Bereit, {name}? Dann blättere um zu Seite drei. Dort wartet dein Stall-Ausweis. Leni, Ende."
+ },
+ {
+  "id": "s01",
+  "p": 3,
+  "who": "leni",
+  "t": "Dein Stall-Ausweis",
+  "k": "Station 1",
+  "task": "Den großen Namen mit dem Finger und dann mit dem Stift nachfahren, den gepunkteten Namen nachspuren und in der letzten Zeile ganz allein schreiben.",
+  "o": "Stallfunk an {name}! Hier ist Leni. {jede_helfer} braucht einen Ausweis.",
+  "b": "Auf dem Hof muss jeder wissen, wer du bist, auch die Ponys. Ponys erkennen Menschen übrigens an der Stimme und am Geruch. Auf deinem Ausweis steht schon dein Name, ganz groß und hell. Fahre ihn zuerst mit dem Finger nach, dann mit dem Bleistift, Buchstabe für Buchstabe. In der Zeile darunter ist dein Name aus kleinen Punkten. Verbinde die Punkte. Und in der untersten Zeile schreibst du deinen Namen ganz allein.",
+  "c": "Drück jetzt auf Pause und leg los, {name}. Ich bin gespannt auf deinen Ausweis. Leni, Ende."
+ },
+ {
+  "id": "s02",
+  "p": 4,
+  "who": "tom",
+  "t": "Der Putzkasten",
+  "k": "Station 2",
+  "task": "Striegel, Hufkratzer, Bürste und Schwamm mit dem passenden Schatten verbinden. Den Schwamm gelb anmalen.",
+  "o": "Stallfunk an {name}! Moin {name}, hier ist Tom, der Stallmeister.",
+  "b": "Bevor ein Pony geritten wird, wird es geputzt. Dafür gibt es den Putzkasten. Mit dem runden Striegel löst du den Staub aus dem Fell. Mit der Bürste streichst du das Fell glatt. Mit dem Hufkratzer holst du Steinchen aus den Hufen. Und mit dem Schwamm wischst du sanft über Augen und Nase. Mir ist der Putzkasten umgefallen. Jetzt liegen nur noch die Schatten da. Verbinde jedes Putzzeug mit seinem Schatten. Danach malst du den Kreis beim Schwamm gelb an.",
+  "c": "Drück auf Pause und räum auf, {name}. Danke für deine Hilfe! Tom, Ende."
+ },
+ {
+  "id": "s03",
+  "p": 5,
+  "who": "paula",
+  "t": "Was frisst Flocke?",
+  "k": "Station 3",
+  "task": "Heu, Gras, Möhre und Apfel einkreisen; Schokolade, Eis, Bonbon und Pizza durchstreichen.",
+  "o": "Stallfunk an {name}! Guten Tag {name}, hier spricht Doktor Paula, die Tierärztin.",
+  "b": "Ponys haben einen empfindlichen Bauch. Sie fressen fast den ganzen Tag, aber nur Pflanzen: Gras auf der Weide und Heu im Stall. Heu ist getrocknetes Gras. Als kleine Belohnung gibt es eine Möhre oder ein Stück Apfel. Süßigkeiten und unser Essen sind nichts für Ponys. Davon bekommen sie schlimmes Bauchweh. Schau dir die Bilder an. Kreise alles ein, was Flocke fressen darf. Und streiche durch, was Bauchweh macht.",
+  "c": "Drück auf Pause, {name}. Flocke verlässt sich auf dich. Doktor Paula, Ende."
+ },
+ {
+  "id": "s04",
+  "p": 6,
+  "who": "tom",
+  "t": "Futterzeit",
+  "k": "Station 4",
+  "task": "Möhren, Äpfel und Heubündel zählen und die Zahl einkreisen. Den Eimer mit mehr Äpfeln einkreisen.",
+  "o": "Stallfunk an {name}! Hier ist wieder Tom. Es ist Futterzeit, {name}!",
+  "b": "Ein Pony wie Flocke darf nicht zu viel fressen, sonst wird es zu dick. Darum zähle ich das Futter genau ab. Hilf mir beim Zählen! In jeder Reihe liegt Futter. Zähle laut mit dem Finger und kreise die richtige Zahl ein. Unten stehen zwei Eimer mit Äpfeln. Über welchem Eimer sind mehr Äpfel? Den kreist du ein.",
+  "c": "Drück auf Pause und zähl los, {name}. Flocke hat schon Hunger. Tom, Ende."
+ },
+ {
+  "id": "s05",
+  "p": 7,
+  "who": "leni",
+  "t": "Flocke putzen",
+  "k": "Station 5",
+  "task": "Hör-Aufgabe: Mähne gelb, Schweif braun, alle vier Hufe schwarz (Bleistift), Halfter rot. Fördert genaues Zuhören und Körperteile.",
+  "o": "Stallfunk an {name}! Hier ist Leni. Jetzt wird Flocke geputzt, {name}.",
+  "b": "Dabei lernst du, wie die Teile vom Pony heißen. Hör gut zu, ich sage es dir der Reihe nach. Die langen Haare am Hals heißen Mähne. Male die Mähne gelb an. Die langen Haare hinten heißen Schweif. Male den Schweif braun an. Ganz unten an den Beinen sind die Hufe. Ein Pony hat vier Hufe. Male alle vier Hufe mit dem Bleistift dunkel an. Und am Kopf trägt Flocke ein Halfter. Daran führt man das Pony. Male das Halfter rot an.",
+  "c": "Wenn du etwas vergessen hast, hör einfach noch einmal zu. Drück jetzt auf Pause, {name}. Leni, Ende."
+ },
+ {
+  "id": "s06",
+  "p": 8,
+  "who": "tom",
+  "t": "Klein und groß",
+  "k": "Station 6",
+  "task": "Vier Ponys nach Größe ordnen (1 = kleinstes). Das größte Hufeisen anmalen.",
+  "o": "Stallfunk an {name}! Tom hier. Ich brauche deine guten Augen, {name}.",
+  "b": "Pferde gibt es in vielen Größen. Ein Shetlandpony wie Flocke ist klein, etwa so hoch wie ein Tisch. Große Pferde sind höher als eine Tür! Die Größe misst man übrigens an der Schulter. Die Stelle heißt Widerrist. Schau dir die vier Ponys an. Welches ist das kleinste? Schreib eine Eins in den Kreis. Dann die Zwei, die Drei, und das größte bekommt die Vier. Unten liegen Hufeisen. Male das größte an.",
+  "c": "Drück auf Pause und sortiere, {name}. Tom, Ende."
+ },
+ {
+  "id": "s07",
+  "p": 9,
+  "who": "leni",
+  "t": "Die Turnierschleifen",
+  "k": "Station 7",
+  "task": "Farb- und Formenmuster fortsetzen. Die dritte Reihe ist die Profi-Aufgabe.",
+  "o": "Stallfunk an {name}! Hier ist Leni mit einer Knobel-Aufgabe für dich, {name}.",
+  "b": "Auf einem Turnier bekommen Reiterinnen und Reiter bunte Schleifen. Ich hänge sie immer in einem Muster auf. Aber am Ende fehlen ein paar Farben. Schau dir jede Reihe genau an und sag die Farben laut: rot, blau, rot, blau. Wie geht es weiter? Male die leeren Schleifen passend an. Die unterste Reihe ist für echte Profis.",
+  "c": "Drück auf Pause und knoble, {name}. Du schaffst das! Leni, Ende."
+ },
+ {
+  "id": "s08",
+  "p": 10,
+  "who": "leni",
+  "t": "Was kommt zuerst?",
+  "k": "Station 8",
+  "task": "Reihenfolge: Pony von der Weide holen (1), putzen (2), satteln (3), reiten (4). Die Bilder sind gemischt, Ihr Kind schreibt die Zahlen in die Kreise.",
+  "o": "Stallfunk an {name}! Hier ist Leni. {name}, bevor man reitet, gibt es eine feste Reihenfolge.",
+  "b": "Hör gut zu, so machen wir das auf dem Ponyhof jeden Tag. Zuerst holen wir das Pony von der Weide. Dann wird es geputzt, damit kein Sandkorn unter dem Sattel drückt. Danach kommt der Sattel auf den Rücken. Und erst ganz zum Schluss wird geritten. Die vier Bilder sind durcheinander geraten. Welches Bild kommt zuerst? Schreib eine Eins in den Kreis darunter. Dann die Zwei, die Drei und die Vier.",
+  "c": "Drück auf Pause und bring die Bilder in die richtige Reihenfolge, {name}. Leni, Ende."
+ },
+ {
+  "id": "s09",
+  "p": 11,
+  "who": "leni",
+  "t": "Schritt, Trab, Galopp",
+  "k": "Station 9",
+  "task": "Bewegungspause: gehen (Schritt), locker laufen (Trab), galoppieren. Danach die drei Hufspuren als Schwungübung vom grünen Punkt bis zum Stern nachfahren.",
+  "o": "Stallfunk an {name}! Leni hier. Aufstehen, {name}, jetzt wird sich bewegt!",
+  "b": "Ponys haben drei Gangarten. Die langsamste heißt Schritt. Geh ganz ruhig durchs Zimmer: klipp, klopp, klipp, klopp. Schneller ist der Trab. Lauf locker auf der Stelle und heb die Knie: tak, tak, tak, tak. Am schnellsten ist der Galopp. Galoppiere einmal um den Tisch: ta-da-damm, ta-da-damm! Und jetzt bleib stehen und schnaube wie ein Pony: Brrrr! Atme tief ein und langsam aus. Setz dich wieder hin. Im Heft siehst du drei Hufspuren: kleine Bögen für den Schritt, Zacken für den Trab und große Schlaufen für den Galopp. Fahre jede Spur vom grünen Punkt bis zum Stern nach.",
+  "c": "Drück auf Pause und fahr die Spuren nach, {name}. Das hast du toll gemacht. Leni, Ende."
+ },
+ {
+  "id": "s10",
+  "p": 12,
+  "who": "tom",
+  "t": "Anfangslaute im Stall",
+  "k": "Station 10",
+  "task": "Möhre, Apfel, Hufeisen und Sattel mit M, A, H und S verbinden.",
+  "o": "Stallfunk an {name}! Tom hier. Spitz die Ohren, {name}!",
+  "b": "Jedes Wort fängt mit einem Laut an. Sprich mir nach und hör auf den Anfang: Mmmöhre. Die Möhre fängt mit M an. Aaaapfel. Der Apfel fängt mit A an. Hhhufeisen. Das Hufeisen fängt mit H an. Sssattel. Der Sattel fängt mit S an. Sag jedes Wort noch einmal laut. Dann verbinde das Bild mit seinem Anfangsbuchstaben.",
+  "c": "Drück auf Pause und verbinde, {name}. Tom, Ende."
+ },
+ {
+  "id": "s11",
+  "p": 13,
+  "who": "leni",
+  "t": "Der Weg zur Weide",
+  "k": "Station 11",
+  "task": "Labyrinth: den Weg von Flocke zum Gras finden. Fördert Stiftführung und Vorausdenken.",
+  "o": "Stallfunk an {name}! Hier ist Leni. {name}, Flocke möchte auf die Weide.",
+  "b": "Wenn du ein Pony führst, gehst du neben seiner Schulter, nicht davor und nicht dahinter. Und du gehst ruhig, ohne zu rennen. Führe Flocke jetzt durch die Wege bis zum saftigen Gras. Aber Vorsicht, manche Wege enden am Zaun. Fahre den Weg zuerst mit dem Finger. Wenn du ihn gefunden hast, zeichnest du ihn mit dem Stift nach.",
+  "c": "Drück auf Pause und führe Flocke, {name}. Leni, Ende."
+ },
+ {
+  "id": "s12",
+  "p": 14,
+  "who": "tom",
+  "t": "Minka war hier!",
+  "k": "Station 12",
+  "task": "Fehlersuche: fünf Unterschiede zwischen zwei Stallbildern finden.",
+  "o": "Stallfunk an {name}! Tom hier. {name}, in meiner Sattelkammer stimmt etwas nicht.",
+  "b": "Ich räume jeden Abend alles an seinen Platz. Aber heute Nacht war Minka, unsere Stallkatze, in der Sattelkammer. Und jetzt ist einiges anders! Links siehst du, wie es gestern war. Rechts siehst du, wie es heute aussieht. Findest du die fünf Unterschiede? Für jeden Unterschied malst du unten ein Hufeisen an.",
+  "c": "Drück auf Pause und schau genau hin, {name}. Tom, Ende."
+ },
+ {
+  "id": "s13",
+  "p": 15,
+  "who": "paula",
+  "t": "Fohlen und Mama",
+  "k": "Station 13",
+  "task": "Stuten und Fohlen nach Fellfarbe zuordnen: Schimmel, Rappe, Fuchs, Schecke.",
+  "o": "Stallfunk an {name}! Doktor Paula hier. {name}, heute sind die Fohlen auf der Weide.",
+  "b": "Ein Pferdebaby heißt Fohlen. Seine Mama heißt Stute. Ein Fohlen kann schon kurz nach der Geburt stehen und laufen. Pferde haben verschiedene Fellfarben, und die haben Namen. Ein weißes Pferd heißt Schimmel. Ein schwarzes heißt Rappe. Ein rotbraunes heißt Fuchs. Und ein geflecktes heißt Schecke. Die Fohlen sind durcheinander gelaufen. Verbinde jedes Fohlen mit der Mama, die die gleiche Fellfarbe hat.",
+  "c": "Drück auf Pause und bring die Fohlen zurück, {name}. Doktor Paula, Ende."
+ },
+ {
+  "id": "s14",
+  "p": 16,
+  "who": "tom",
+  "t": "Dein Glückshufeisen",
+  "k": "Station 14",
+  "task": "Nummerierte Hufeisen der Reihe nach verbinden: Es entsteht der Anfangsbuchstabe des eigenen Namens. Danach die Hufeisen bunt anmalen.",
+  "o": "Stallfunk an {name}! Tom hier. {name}, ich habe etwas nur für dich geschmiedet.",
+  "b": "Ein Hufeisen schützt den Huf, so wie ein Schuh deinen Fuß. Der Hufschmied nagelt es fest. Das tut dem Pony nicht weh, denn der Huf ist aus Horn, wie dein Fingernagel. Viele Menschen hängen ein Hufeisen als Glücksbringer auf. Auf deiner Seite liegen ganz viele Glückshufeisen mit Zahlen. Verbinde sie mit dem Stift der Reihe nach: von der Eins zur Zwei, zur Drei und immer weiter. Welcher Buchstabe kommt heraus? Genau, der erste Buchstabe von deinem Namen! Male die Hufeisen dann bunt an.",
+  "c": "Drück auf Pause, {name}. Das ist dein eigenes Glückshufeisen. Tom, Ende."
+ },
+ {
+  "id": "s15",
+  "p": 17,
+  "who": "leni",
+  "t": "Alles an seinen Platz",
+  "k": "Station 15",
+  "task": "Sortieren: Bürste, Striegel, Schwamm in den Putzkasten; Möhre, Apfel, Heu in den Futtereimer.",
+  "o": "Stallfunk an {name}! Hier ist Leni. {name}, der Tag ist fast vorbei.",
+  "b": "Am Abend räumt eine gute Stallhelferin und ein guter Stallhelfer den Hof auf. Dann findet man morgen alles wieder, und kein Pony tritt auf etwas drauf. In der Mitte liegen sechs Sachen. Putzzeug gehört in den Putzkasten. Futter gehört in den Futtereimer. Verbinde jedes Ding mit dem richtigen Platz.",
+  "c": "Drück auf Pause und räum auf, {name}. Danach wartet eine Überraschung. Leni, Ende."
+ },
+ {
+  "id": "s16",
+  "p": 18,
+  "who": "leni",
+  "t": "Dein Pferdeführerschein",
+  "k": "Finale",
+  "task": "Glückwunsch! Urkunde fertig machen: Unterschrift, Abzeichen ausmalen und Minka-Anzahl eintragen.",
+  "o": "Stallfunk an {name}! Herzlichen Glückwunsch, {name}!",
+  "b": "Du hast geputzt, gefüttert, gezählt und genau hingeschaut. Du weißt jetzt, was ein Pony frisst, wie seine Körperteile heißen und was seine Ohren dir sagen. Doktor Paula, Tom und ich sind sehr stolz auf dich. Und Flocke auch! Auf dieser Seite ist dein Pferdeführerschein. Schreib deine Unterschrift auf die Linie und male das Abzeichen aus. Und wie oft hast du Minka gefunden? Trag die Zahl ein.",
+  "c": "Zeig deinen Pferdeführerschein deiner Familie, {name}. Du bist jetzt {echte_helfer} vom Ponyhof. Bis bald! Leni, Ende."
+ }
+];
+const AUDIO_READY=false; // erst nach der Vertonung auf true
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{const v=localStorage.getItem("ph_"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("ph_"+k,JSON.stringify(v))}catch(e){}}};
+const qs=new URLSearchParams(location.search);
+let gen=0, order=null, cur=0, seq=[], part=0, playing=false, actx=null, totals=[], doneSet=new Set(store.get("done",[]));
+
+// ---------- Personalisierung ----------
+const GAS="";           // Apps Script (Name + persönliche Funksprüche per Code – kein Name in der Adresse)
+const pcache={};
+function kode(){ const k=(qs.get("k")||store.get("k","")||"").toLowerCase(); return /^[a-z0-9]{6,16}$/.test(k)?k:""; }
+async function loadOrder(){
+  const k=kode(); if(!k||!GAS) return;
+  try{
+    const r=await fetch(GAS+"?k="+k); const d=await r.json(); if(!d.ok) throw 0;
+    order={name:d.name,g:d.g}; store.set("k",k);
+    $("#forName").textContent="Der Pferdeführerschein für "+order.name;
+    const p=$("#pName");p.hidden=false;p.textContent="🎧 Die Funksprüche sind persönlich für "+order.name+" eingesprochen.";
+  }catch(e){ console.warn("Bestellung nicht gefunden"); }
+}
+function b64url(b){ const bin=atob(b), u=new Uint8Array(bin.length); for(let i=0;i<bin.length;i++)u[i]=bin.charCodeAt(i); return URL.createObjectURL(new Blob([u],{type:"audio/mpeg"})); }
+function personal(i){
+  if(!order||!GAS) return Promise.resolve({});
+  if(!pcache[i]) pcache[i]=fetch(GAS+"?k="+kode()+"&s="+i).then(r=>r.json()).then(d=>({open:d.open?b64url(d.open):null,close:d.close?b64url(d.close):null})).catch(()=>{delete pcache[i];return {}});
+  return pcache[i];
+}
+function clips(s){ return [{p:"open",f:`audio/v2/${s.id}_open_neutral.mp3`},`audio/v2/${s.id}_body.mp3`,{p:"close",f:`audio/v2/${s.id}_close_neutral.mp3`}]; }
+async function src(x){ if(typeof x==="string") return x; const p=await personal(cur); return p[x.p]||x.f; }
+
+// ---------- Funk-Geräusche (ohne Dateien) ----------
+function ctx(){ if(!actx){ try{actx=new (window.AudioContext||window.webkitAudioContext)()}catch(e){} } if(actx&&actx.state==="suspended")actx.resume(); return actx }
+function sfx(kind){
+  const a=ctx(); if(!a) return Promise.resolve();
+  const t=a.currentTime, g=a.createGain(); g.connect(a.destination);
+  if(kind==="beep"){ // Roger-Piep
+    const o=a.createOscillator(); o.type="sine"; o.frequency.setValueAtTime(1150,t); o.frequency.setValueAtTime(1450,t+.09);
+    g.gain.setValueAtTime(.0001,t); g.gain.exponentialRampToValueAtTime(.18,t+.01); g.gain.exponentialRampToValueAtTime(.0001,t+.2);
+    o.connect(g); o.start(t); o.stop(t+.22); return new Promise(r=>setTimeout(r,260));
+  }
+  const len=kind==="on"?.55:.35, buf=a.createBuffer(1,a.sampleRate*len,a.sampleRate), d=buf.getChannelData(0);
+  for(let i=0;i<d.length;i++){ d[i]=(Math.random()*2-1)*(1-i/d.length)*.6 }
+  const n=a.createBufferSource(); n.buffer=buf; const f=a.createBiquadFilter(); f.type="bandpass"; f.frequency.value=1800; f.Q.value=.8;
+  n.connect(f); f.connect(g); g.gain.setValueAtTime(.22,t); n.start(t);
+  return new Promise(r=>setTimeout(r,len*1000+60)).then(()=>sfx("beep"));
+}
+
+// ---------- Player ----------
+const au=$("#au");
+function fmt(s){s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")}
+function setStation(i,autoplay){
+  cur=Math.max(0,Math.min(ST.length-1,i)); const s=ST[cur], c=CREW[s.who];
+  gen++; au.pause(); playing=false; seq=clips(s); part=0; stopUI(); au.removeAttribute("src"); au.load();
+  $("#title").textContent=s.t; $("#kicker").textContent="Funkspruch · "+s.k;
+  $("#who").textContent=c.name+" · "+c.role; $("#spImg").src=c.img;
+  $("#prog").style.width="0"; $("#time").textContent=""; $("#state").textContent="Bereit zum Empfang";
+  $("#hint").textContent="Drück den gelben Knopf und hör gut zu!"; $("#next").classList.remove("show"); $("#txt").hidden=true;
+  document.querySelectorAll(".tile").forEach((t,j)=>t.setAttribute("aria-current",j===cur));
+  history.replaceState(null,"","?s="+cur+(kode()?"&k="+kode():""));
+  personal(cur); if(cur+1<ST.length) personal(cur+1);
+  if(autoplay) start();
+}
+async function playPart(){
+  const g=gen, u=await src(seq[part]); if(g!==gen) return;
+  au.src=u; au.load();
+  const p=au.play(); if(p) p.catch(()=>{ stopUI(); $("#hint").textContent="Tippe nochmal auf den gelben Knopf."; });
+}
+function fill(t){const n=order?order.name:"Emma",g=order?order.g:"w",m=g==="m"||g==="Junge";return t.replaceAll("{name}",n).replaceAll("{jede_helfer}",m?"Jeder Stallhelfer":"Jede Stallhelferin").replaceAll("{echte_helfer}",m?"ein echter Stallhelfer":"eine echte Stallhelferin")}
+function showText(){const s=ST[cur],x=$("#txt");x.hidden=false;x.innerHTML="<b>Funkspruch (Text-Vorschau, Ton folgt)</b>"+[s.o,s.b,s.c].map(fill).join(" ");}
+async function start(){
+  if(!AUDIO_READY){ showText(); finished(); $("#state").textContent="Text-Vorschau"; return; }
+  const g=gen; ctx(); playing=true; uiPlay(); $("#state").textContent="Funkverbindung …";
+  if(part===0 && !au.currentTime){ await sfx("on"); if(g!==gen||!playing) return; }
+  if(au.src && !au.ended && au.currentTime>0){ au.play(); } else playPart();
+  $("#state").textContent="Empfang läuft"; media();
+}
+function pause(){ au.pause(); playing=false; stopUI(); $("#state").textContent="Pause"; $("#hint").textContent="Pause – löse die Aufgabe. Danach geht es mit dem gelben Knopf weiter."; }
+function uiPlay(){ $("#radio").classList.add("playing"); $("#speaker").classList.add("talk"); $("#playIco").innerHTML='<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>'; $("#play").setAttribute("aria-label","Pause"); $("#hint").textContent="Hör gut zu …"; }
+function stopUI(){ $("#radio").classList.remove("playing"); $("#speaker").classList.remove("talk"); $("#playIco").innerHTML='<path d="M8 5v14l11-7z"/>'; $("#play").setAttribute("aria-label","Abspielen"); }
+au.addEventListener("ended",async()=>{
+  const g=gen;
+  if(part<seq.length-1){ part++; await sfx("beep"); if(playing&&g===gen) playPart(); }
+  else{ playing=false; stopUI(); await sfx("off"); if(g===gen) finished(); }
+});
+au.addEventListener("timeupdate",()=>{
+  const d=au.duration||0, frac=d?au.currentTime/d:0, w=((part+frac)/seq.length)*100;
+  $("#prog").style.width=w+"%"; $("#time").textContent=fmt(au.currentTime)+(d?" / "+fmt(d):"");
+});
+au.addEventListener("error",()=>{ const x=seq[part]; if(x&&typeof x==="object"&&au.src.startsWith("blob:")){ seq[part]=x.f; playPart(); return; } if(part<seq.length-1){part++;playPart()} else {stopUI();$("#state").textContent="Funkstörung – bitte nochmal versuchen";} });
+function finished(){
+  doneSet.add(ST[cur].id); store.set("done",[...doneSet]); renderGrid();
+  $("#prog").style.width="100%"; $("#state").textContent="Funkspruch beendet";
+  if(cur<ST.length-1){ $("#hint").textContent="Super! Wenn du fertig bist, geht es weiter."; const n=$("#next"); n.textContent="Weiter zu Seite "+ST[cur+1].p+" →"; n.classList.add("show"); }
+  else{ $("#hint").textContent="Geschafft! 🐴 Zeig deinen Pferdeführerschein deiner Familie."; }
+}
+$("#play").onclick=()=>playing?pause():start();
+$("#back").onclick=()=>{ au.currentTime=Math.max(0,au.currentTime-10) };
+$("#again").onclick=()=>{ au.pause(); part=0; au.removeAttribute("src"); au.currentTime=0; start(); };
+$("#next").onclick=()=>{ setStation(cur+1,false); window.scrollTo({top:0,behavior:"smooth"}) };
+$("#bar").onclick=e=>{ const r=e.currentTarget.getBoundingClientRect(); if(au.duration) au.currentTime=au.duration*((e.clientX-r.left)/r.width) };
+function media(){ if(!("mediaSession" in navigator))return; const s=ST[cur];
+  navigator.mediaSession.metadata=new MediaMetadata({title:s.t,artist:CREW[s.who].name,album:"Mission Ponyhof",artwork:[{src:new URL(CREW[s.who].img,location.href).href,sizes:"512x512",type:"image/png"}]});
+  navigator.mediaSession.setActionHandler("play",start); navigator.mediaSession.setActionHandler("pause",pause); }
+
+// ---------- Stationen ----------
+function renderGrid(){
+  const g=$("#grid"); g.innerHTML="";
+  ST.forEach((s,i)=>{
+    const b=document.createElement("button"); b.className="tile"+(doneSet.has(s.id)?" done":"")+(i===0||i===16?" big2":"");
+    b.innerHTML=`<div><div class="n">${i===0?"Start":i===16?"Urkunde":i}</div><div class="t">${s.t}</div></div><img src="${CREW[s.who].img}" alt="">`;
+    b.setAttribute("aria-current",i===cur); b.onclick=()=>{ setStation(i,false); window.scrollTo({top:0,behavior:"smooth"}) };
+    g.appendChild(b);
+  });
+}
+// ---------- Kiko ----------
+let kc=store.get("minka",0); const kU=()=>{$("#kCnt").textContent=kc;store.set("minka",kc)};
+$("#kPlus").onclick=()=>{kc=Math.min(20,kc+1);kU()}; $("#kMinus").onclick=()=>{kc=Math.max(0,kc-1);kU()};
+// ---------- Eltern ----------
+function renderList(){
+  const l=$("#list"); l.innerHTML="";
+  ST.forEach((s,i)=>{ const c=CREW[s.who], d=document.createElement("div"); d.className="item";
+    d.innerHTML=`<img src="${c.img}" alt=""><div><h4>${s.k}: ${s.t}</h4><div class="meta">Heftseite ${s.p} · ${c.name}</div><p>${s.task}</p></div>
+      <button aria-label="${s.t} abspielen"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></button>`;
+    d.querySelector("button").onclick=()=>{ view("kind"); setStation(i,true); window.scrollTo({top:0,behavior:"smooth"}) };
+    l.appendChild(d); });
+}
+function view(v){ $("#kind").hidden=v!=="kind"; $("#eltern").hidden=v!=="eltern"; $("#vKind").setAttribute("aria-pressed",v==="kind"); $("#vEltern").setAttribute("aria-pressed",v==="eltern"); if(v==="eltern"&&playing)pause(); }
+$("#vKind").onclick=()=>view("kind"); $("#vEltern").onclick=()=>view("eltern");
+
+// ---------- Start ----------
+$("#wave").innerHTML=Array.from({length:28},(_,i)=>`<i style="animation-delay:${(i%7)*.11}s"></i>`).join("");
+kU(); renderGrid(); renderList();
+loadOrder().then(()=>{ const s=parseInt(qs.get("s")||"0",10); setStation(isNaN(s)?0:s,false); if(location.hash==="#eltern")view("eltern"); });
+</script>
+</body>
+</html>

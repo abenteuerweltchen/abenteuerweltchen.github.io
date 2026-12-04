@@ -8,6 +8,7 @@ Live: `https://abenteuerweltchen.github.io/<produkt>/` · jede Seite öffnet sic
 | `wald/` | Schatzsuche „Die verlorene Vorratskammer“ | `?b=1…7&k=CODE` |
 | `weihnachten/` | Schatzsuche „Krümels Weihnachtsbäckerei“ | `?b=1…7&k=CODE` |
 | `mondmission/` | Lernreise „Mission zum Mond“ | `?s=0…16&k=CODE` |
+| `ponyhof/` | Lernreise „Mission Ponyhof“ | `?s=0…16&k=CODE` |
 | `dumpling/` | Detektiv-Fall (9–10 J., Test) | – |
 
 **Aufbau jeder Schatzsuche:** `index.html` + `config.js` (beide erzeugt), `theme.css` (Farben/Deko), `img/` (Figuren aus dem Heft), `audio/` (alles **ohne** Namen, einmal vertont).

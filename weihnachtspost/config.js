@@ -2,7 +2,7 @@
 window.SCHATZ={
  "id": "weihnachtspost",
  "titel": "Pias Weihnachtspost",
- "gas": "",
+ "gas": "https://script.google.com/macros/s/AKfycbw5ndwIL83ANkoPFNvV4MiaOojYVr7NMbS4Ug2HfcsNuMM4vx1oRo7dhRHMjuRqxxwH/exec",
  "team": null,
  "finale": "Die Weihnachtspost ist fertig! Frohe Weihnachten, liebe Oma, lieber Opa! ✉️",
  "confetti": [
@@ -123,7 +123,7 @@ window.SCHATZ={
   },
   {
    "nr": 6,
-   "seite": 8,
+   "seite": 9,
    "wer": "P",
    "titel": "Deine Weihnachtspost",
    "aufgabe": "Das Bild bunt anmalen, einen Gruß dazuschreiben und an Oma und Opa schicken.",

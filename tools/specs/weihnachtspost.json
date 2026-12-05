@@ -26,7 +26,7 @@
   "#f4e3c3",
   "#d97b4f"
  ],
- "gas": "",
+ "gas": "https://script.google.com/macros/s/AKfycbw5ndwIL83ANkoPFNvV4MiaOojYVr7NMbS4Ug2HfcsNuMM4vx1oRo7dhRHMjuRqxxwH/exec",
  "qr_farbe": "#b8402f",
  "ohne_anleitung": true,
  "pdf_prefix": "Pias-Weihnachtspost_",
@@ -157,7 +157,7 @@
   },
   {
    "nr": 6,
-   "seite": 8,
+   "seite": 9,
    "wer": "P",
    "bild": "brief",
    "titel": "Deine Weihnachtspost",
@@ -182,8 +182,8 @@
     }
    ],
    "qr": {
-    "x": 720.75,
-    "y": 22.5
+    "x": 711.38,
+    "y": 150.38
    }
   }
  ]

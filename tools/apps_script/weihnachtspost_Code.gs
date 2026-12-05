@@ -15,7 +15,7 @@
  */
 var CONFIG = {
   TOKEN: '__TOKEN__',                                   // geheimer Schlüssel – muss in Make identisch sein
-  TEMPLATE_ID: '1EeeIPhkFvC-PWIq-xlUgg4lyQ41ULKqq',                       // weihnachtspost_vorlage.pdf (darf verschoben/umbenannt werden, nicht löschen)
+  TEMPLATE_ID: '1qlnQKxbcqU0A6Zt99KDJ3utd8lXRMbv1',                       // weihnachtspost_vorlage.pdf (darf verschoben/umbenannt werden, nicht löschen)
   OUTPUT_FOLDER_ID: '1Afrq-TwLsQ5uvulyVUBl8lFXUSvTvd07', // 02 Auslieferungen (automatisch)
   PRIVATE_FOLDER_ID: '1UWcu2O3V01Llq1s0LlENshP3gr96ccm4',                  // 01 Produkte › … › Hörspiel (privat)
   PLAYER_URL: 'https://abenteuerweltchen.github.io/weihnachtspost/',
@@ -86,7 +86,7 @@ var PERSONAL = [
  }
 ];
 // QR-Karten: Seite (Position im Heft), linke untere Ecke in pt, Farbe
-var QRS = [{"b": 1, "pos": 3, "color": "#b8402f", "x": 722.25, "y": 454.75}, {"b": 2, "pos": 4, "color": "#b8402f", "x": 722.25, "y": 454.75}, {"b": 3, "pos": 5, "color": "#b8402f", "x": 722.25, "y": 454.75}, {"b": 4, "pos": 6, "color": "#b8402f", "x": 722.25, "y": 454.75}, {"b": 5, "pos": 7, "color": "#b8402f", "x": 722.25, "y": 454.75}, {"b": 6, "pos": 8, "color": "#b8402f", "x": 720.75, "y": 22.5}];
+var QRS = [{"b": 1, "pos": 3, "color": "#b8402f", "x": 722.25, "y": 454.75}, {"b": 2, "pos": 4, "color": "#b8402f", "x": 722.25, "y": 454.75}, {"b": 3, "pos": 5, "color": "#b8402f", "x": 722.25, "y": 454.75}, {"b": 4, "pos": 6, "color": "#b8402f", "x": 722.25, "y": 454.75}, {"b": 5, "pos": 7, "color": "#b8402f", "x": 722.25, "y": 454.75}, {"b": 6, "pos": 9, "color": "#b8402f", "x": 711.38, "y": 150.38}];
 
 // ---------------- Make → neue Bestellung ----------------
 function doPost(e) { return json_(bestellung_((e && e.parameter) || {})); }

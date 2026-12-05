@@ -19,9 +19,7 @@
  */
 var CONFIG = {
   TOKEN: '__TOKEN__',                                       // geheimer Schlüssel – muss in Make identisch sein
-  TEMPLATE_ID: '',                                          // wird von vorlageHolen() automatisch eingetragen (Script-Eigenschaft)
-  TEMPLATE_URL: 'https://abenteuerweltchen.github.io/tools/ponyhof_vorlage.bin',
-  TEMPLATE_KEY: '__KEY__',                                  // Schlüssel zur verschlüsselten Vorlage
+  TEMPLATE_ID: '__TEMPLATE_ID__',                           // ponyhof_vorlage.pdf im privaten Produktordner (Drive)
   PRODUCT_FOLDER_ID: '1uEOM7LmuXaSGe_eQP60AMNoMcFgDVtTJ',   // 01 Produkte › Mission Ponyhof
   PRIVATE_FOLDER_ID: '1ljhE7As9A15LjBp1t8izA4gUTQ1RnMuV',   // 01 Produkte › Mission Ponyhof › Funksprüche (privat)
   OUTPUT_FOLDER_ID: '1Afrq-TwLsQ5uvulyVUBl8lFXUSvTvd07',    // 02 Auslieferungen (automatisch)
@@ -239,19 +237,6 @@ function doGet(e) {
 
 // ---------------- Einrichtung (einmal im Editor ausführen) ----------------
 /** Holt die (verschlüsselte) Vorlage von GitHub, entschlüsselt sie und legt sie in den Produktordner. Ebenso bei Vorlagen-Updates. */
-function vorlageHolen() {
-  var enc = UrlFetchApp.fetch(CONFIG.TEMPLATE_URL + '?v=' + Date.now()).getContent();
-  var plain = xorStream_(enc, CONFIG.TEMPLATE_KEY);
-  var signed = new Array(plain.length);
-  for (var i = 0; i < plain.length; i++) signed[i] = plain[i] > 127 ? plain[i] - 256 : plain[i];
-  if (String.fromCharCode.apply(null, plain.subarray(0, 5)) !== '%PDF-') throw new Error('Entschlüsselung fehlgeschlagen');
-  var folder = DriveApp.getFolderById(CONFIG.PRODUCT_FOLDER_ID);
-  var old = folder.getFilesByName('ponyhof_vorlage.pdf');
-  while (old.hasNext()) old.next().setTrashed(true);
-  var f = folder.createFile(Utilities.newBlob(signed, 'application/pdf', 'ponyhof_vorlage.pdf'));
-  PropertiesService.getScriptProperties().setProperty('TEMPLATE_ID', f.getId());
-  Logger.log('Vorlage gespeichert: ' + f.getId() + ' (' + plain.length + ' Bytes)');
-}
 /** Einmal ausführen: täglicher Aufräum-Auftrag (löscht alte Bestellungen nach KEEP_DAYS Tagen). */
 function einrichten() {
   ScriptApp.getProjectTriggers().forEach(function (t) { if (t.getHandlerFunction() === 'aufraeumen') ScriptApp.deleteTrigger(t); });
@@ -278,7 +263,7 @@ function testlauf() {
 // ---------------- Hilfsfunktionen ----------------
 function templateBytes_() {
   var id = PropertiesService.getScriptProperties().getProperty('TEMPLATE_ID') || CONFIG.TEMPLATE_ID;
-  if (!id) throw new Error('TEMPLATE: Vorlage fehlt – im Editor einmal vorlageHolen ausführen');
+  if (!id) throw new Error('TEMPLATE: Vorlage fehlt – TEMPLATE_ID in CONFIG eintragen');
   return DriveApp.getFileById(id).getBlob().getBytes();
 }
 function privatOrdner_(code, create) {

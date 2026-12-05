@@ -390,14 +390,14 @@ const ST=[
   "c": "Zeig deinen Pferdeführerschein deiner Familie, {name}. Du bist jetzt {echte_helfer} vom Ponyhof. Bis bald! Leni, Ende."
  }
 ];
-const AUDIO_READY=false; // erst nach der Vertonung auf true
+const AUDIO_READY=true;
 const $=s=>document.querySelector(s);
 const store={get(k,d){try{const v=localStorage.getItem("ph_"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("ph_"+k,JSON.stringify(v))}catch(e){}}};
 const qs=new URLSearchParams(location.search);
 let gen=0, order=null, cur=0, seq=[], part=0, playing=false, actx=null, totals=[], doneSet=new Set(store.get("done",[]));
 
 // ---------- Personalisierung ----------
-const GAS="";           // Apps Script (Name + persönliche Funksprüche per Code – kein Name in der Adresse)
+const GAS="https://script.google.com/macros/s/AKfycbzkhlnKuyUjmIWReYAbRExEstK0aWd-iZJSe05_Ev_5VfRqDQ7tW4HmMz3Z6rdLPVcMtQ/exec";           // Apps Script (Name + persönliche Funksprüche per Code – kein Name in der Adresse)
 const pcache={};
 function kode(){ const k=(qs.get("k")||store.get("k","")||"").toLowerCase(); return /^[a-z0-9]{6,16}$/.test(k)?k:""; }
 async function loadOrder(){

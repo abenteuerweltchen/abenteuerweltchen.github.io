@@ -24,9 +24,9 @@ var CONFIG = {
   PRIVATE_FOLDER_ID: '1ljhE7As9A15LjBp1t8izA4gUTQ1RnMuV',   // 01 Produkte › Mission Ponyhof › Funksprüche (privat)
   OUTPUT_FOLDER_ID: '1Afrq-TwLsQ5uvulyVUBl8lFXUSvTvd07',    // 02 Auslieferungen (automatisch)
   PDF_PREFIX: 'Mission-Ponyhof_',
-  AUDIO_AN: false,                                          // erst nach der Vertonung auf true
+  AUDIO_AN: true,                                          // erst nach der Vertonung auf true
   AUDIO_MODEL: 'eleven_v3',
-  VOICES: { leni: '', paula: '', tom: '' },                 // ElevenLabs-Stimmen, kommen mit der Vertonung
+  VOICES: { leni: 'AnvlJBAqSLDzEevYr9Ap', paula: 'ViKqgJNeCiWZlYgHiAOO', tom: 'MzaJzH0gLKidleb8yHZ2' },                 // ElevenLabs-Stimmen, kommen mit der Vertonung
   KEEP_DAYS: 400,
 };
 var GENDER = {

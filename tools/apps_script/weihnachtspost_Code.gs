@@ -15,7 +15,7 @@
  */
 var CONFIG = {
   TOKEN: '__TOKEN__',                                   // geheimer Schlüssel – muss in Make identisch sein
-  TEMPLATE_ID: '1vv199DS1PEW-mqzGLyPpxImDl3Gkyblz',                       // weihnachtspost_vorlage.pdf (darf verschoben/umbenannt werden, nicht löschen)
+  TEMPLATE_ID: '1EeeIPhkFvC-PWIq-xlUgg4lyQ41ULKqq',                       // weihnachtspost_vorlage.pdf (darf verschoben/umbenannt werden, nicht löschen)
   OUTPUT_FOLDER_ID: '1Afrq-TwLsQ5uvulyVUBl8lFXUSvTvd07', // 02 Auslieferungen (automatisch)
   PRIVATE_FOLDER_ID: '1UWcu2O3V01Llq1s0LlENshP3gr96ccm4',                  // 01 Produkte › … › Hörspiel (privat)
   PLAYER_URL: 'https://abenteuerweltchen.github.io/weihnachtspost/',
@@ -99,7 +99,7 @@ function bestellung_(p) {
     var order = String(p.order_id || ('TEST-' + Utilities.formatDate(new Date(), 'Europe/Berlin', 'yyyyMMdd-HHmmss')));
     var code = props.getProperty('o_' + order) || neuerCode_();      // Nachliefern → gleicher Code, gedruckte QR-Codes bleiben gültig
     var qrs = QRS.map(function (q) { return { pos: q.pos, x: q.x, y: q.y, scale: q.scale, color: q.color, url: CONFIG.PLAYER_URL + '?b=' + q.b + '&k=' + code }; });
-    var r = personalizeSchatz(DriveApp.getFileById(CONFIG.TEMPLATE_ID).getBlob().getBytes(), input.name, input.gender, qrs);
+    var r = personalizeSchatz(DriveApp.getFileById(CONFIG.TEMPLATE_ID).getBlob().getBytes(), input.name, input.gender, qrs, { oma: p.oma, opa: p.opa });
 
     var folderName = safe_(order) + '_' + safe_(r.name);
     var parent = DriveApp.getFolderById(CONFIG.OUTPUT_FOLDER_ID);

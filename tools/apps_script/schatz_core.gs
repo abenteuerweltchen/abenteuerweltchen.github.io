@@ -24,12 +24,25 @@ function cleanGender_(raw) {
 /**
  * @param qrs  Liste {pos, x, y, url, color}: pos = Seitenposition (1-basiert), x/y = linke untere Ecke der Karte in pt
  */
-function personalizeSchatz(tplBytes, rawName, rawGender, qrs) {
+function cleanExtra_(raw, fallback, font) {
+  // Optionale Zusatz-Namen (z. B. „Oma Gisela“): bei Problemen still auf den Standard zurückfallen, nie die Bestellung abbrechen.
+  try {
+    var v = String(raw || '').normalize('NFC').replace(/[„“"”<>]/g, '').replace(/\s+/g, ' ').trim();
+    if (!v || /[@0-9]/.test(v) || Array.from(v).length > 22) return fallback;
+    if (v === v.toLowerCase() || v === v.toUpperCase()) v = v.toLowerCase().replace(/(^|[\s\-'’])(\p{L})/gu, function (_, sep, ch) { return sep + ch.toUpperCase(); });
+    if (Array.from(v).some(function (ch) { return !font.glyphs[ch]; })) return fallback;
+    return v;
+  } catch (e) { return fallback; }
+}
+
+/** @param extra  optional {oma, opa, …}: füllt Platzhalter {oma}/{opa} in den Slots (Standard „Oma“/„Opa“) */
+function personalizeSchatz(tplBytes, rawName, rawGender, qrs, extra) {
   var name = cleanName_(rawName), gender = cleanGender_(rawGender);
   var bytes = tplBytes instanceof Uint8Array ? tplBytes : Uint8Array.from(tplBytes, function (b) { return b & 255; });
   var data = readData_(bytes), font = data.font;
   var missing = Array.from(name).filter(function (ch) { return !font.glyphs[ch]; });
   if (missing.length) throw new Error('UNSUPPORTED_CHAR: Zeichen nicht in der Schrift: ' + missing.join(' '));
+  var vals = { name: name, oma: cleanExtra_((extra || {}).oma, 'Oma', font), opa: cleanExtra_((extra || {}).opa, 'Opa', font) };
 
   var tail = asciiSlice_(bytes, Math.max(0, bytes.length - 2048), bytes.length);
   var prev = parseInt(/startxref\s+(\d+)\s+%%EOF\s*$/.exec(tail)[1], 10);
@@ -44,7 +57,7 @@ function personalizeSchatz(tplBytes, rawName, rawGender, qrs) {
 
   var ops = {};
   data.slots.forEach(function (slot) {
-    var segText = function (seg) { return seg.text.replace('{name}', name); };
+    var segText = function (seg) { return seg.text.replace(/\{(name|oma|opa)\}/g, function (_, k) { return vals[k]; }); };
     var widthAt = function (scale) {
       return slot.segments.reduce(function (w, seg, i) {
         var l = layout_(font, segText(seg), seg.size * scale, seg.tracking_em, seg.kern);
@@ -86,7 +99,7 @@ function personalizeSchatz(tplBytes, rawName, rawGender, qrs) {
   var add = parts.join(''), out = new Uint8Array(bytes.length + add.length);
   out.set(bytes, 0);
   for (var i = 0; i < add.length; i++) out[bytes.length + i] = add.charCodeAt(i) & 255;
-  return { bytes: out, name: name, gender: gender };
+  return { bytes: out, name: name, gender: gender, oma: vals.oma, opa: vals.opa };
 }
 
 /** QR-Karte: weiße abgerundete Karte mit farbigem Rand, QR-Code, darunter „Botschaft hören“ und ein Play-Symbol. */

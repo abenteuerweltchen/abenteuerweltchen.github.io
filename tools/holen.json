@@ -1,38 +1,6 @@
 [
  {
-  "pfad": "weihnachtspost/audio/b1_2.mp3",
-  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/ifGlVJoNK1HnY3pfyedk/I0e7ak2Z7fMGFPQN55or/content.mp3?Expires=1796421600&KeyName=assets-cdn-key-1&Signature=fRhuzfaNwTsOxXFPyRU5yembXvI="
- },
- {
-  "pfad": "weihnachtspost/audio/b1_4.mp3",
-  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/6PrYot3aK2XY94rkeFti/7TdQjgz3nzbxlbPdPJMw/content.mp3?Expires=1796421600&KeyName=assets-cdn-key-1&Signature=UYasxlPxPpw37uMSUPm8e092oyg="
- },
- {
-  "pfad": "weihnachtspost/audio/b2_2.mp3",
-  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/s00IjhAi91gcvTTwiuyF/hyOvoXfSC9nHTq3fdSyV/content.mp3?Expires=1796421600&KeyName=assets-cdn-key-1&Signature=-mlEGv0K_dVALkL4-EpquXyLpdU="
- },
- {
-  "pfad": "weihnachtspost/audio/b3_2.mp3",
-  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/87DI4K6W8AOUspIsPJFU/aDLUigZx1y9cK64OQX5I/content.mp3?Expires=1796421600&KeyName=assets-cdn-key-1&Signature=LJoqxydaoO38oKKHrbEAtWyY0QQ="
- },
- {
-  "pfad": "weihnachtspost/audio/b4_2.mp3",
-  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/6mfR3vuhnVXHgtPWTdgr/NaRn5F3jjPRbxsk0GNXa/content.mp3?Expires=1796421600&KeyName=assets-cdn-key-1&Signature=PN1NFTqGQ3Dyi7pufkMOMvg67C8="
- },
- {
-  "pfad": "weihnachtspost/audio/b5_2.mp3",
-  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/jlXF0lrxg5NwGX9L0nvG/iqET6NBVpxpJ0P7Ap68n/content.mp3?Expires=1796421600&KeyName=assets-cdn-key-1&Signature=IS47s__Cp182EmJ6la1HeTLOhRs="
- },
- {
-  "pfad": "weihnachtspost/audio/b6_1.mp3",
-  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/zxdXn83NEhFfvMQU1fBe/HpNZJJnmY1CvuPzxhTNp/content.mp3?Expires=1796421600&KeyName=assets-cdn-key-1&Signature=ATnQWsdtBc_ZdNdHHZK0FCmATvc="
- },
- {
-  "pfad": "weihnachtspost/audio/b6_3.mp3",
-  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/7xAyWKhye6RZzmjTNxWR/ZFyTAT31xGduGu4YRLTU/content.mp3?Expires=1796421600&KeyName=assets-cdn-key-1&Signature=Zc6a-PaoEQKz0ZYejs6MC4G5QFw="
- },
- {
-  "pfad": "weihnachtspost/audio/b6_4.mp3",
-  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/7G6OrgTwgX3QmytZ4XWf/1Zc01tsU3ws87yZHH7GC/content.mp3?Expires=1796421600&KeyName=assets-cdn-key-1&Signature=u-0OpBXdG6-tHBqHWfX4wNQ-XuQ="
+  "pfad": "weihnachtspost/src/items2.png",
+  "url": "https://export-download.canva.com/uWpQk/DAHcybuWpQk/-1/0/0008-1907798704500864410.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261204T182144Z&X-Amz-Expires=30003&X-Amz-Signature=b9393779834df254cc3debde82940ad3c4f8a1683f688d8d0a3df699bb99d6bf&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Sat%2C%2005%20Dec%202026%2002%3A41%3A47%20GMT"
  }
 ]

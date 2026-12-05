@@ -15,7 +15,7 @@
  */
 var CONFIG = {
   TOKEN: '__TOKEN__',                                   // geheimer Schlüssel – muss in Make identisch sein
-  TEMPLATE_ID: '1DuTu1ob1BPArz-2MYL2dGrV3mLysqwgB',                       // weihnachtspost_vorlage.pdf (darf verschoben/umbenannt werden, nicht löschen)
+  TEMPLATE_ID: '1YDsm7ZxgCY3ezvDe_BqKkn3N9Sb3-ubx',                       // weihnachtspost_vorlage.pdf (darf verschoben/umbenannt werden, nicht löschen)
   OUTPUT_FOLDER_ID: '1Afrq-TwLsQ5uvulyVUBl8lFXUSvTvd07', // 02 Auslieferungen (automatisch)
   PRIVATE_FOLDER_ID: '1UWcu2O3V01Llq1s0LlENshP3gr96ccm4',                  // 01 Produkte › … › Hörspiel (privat)
   PLAYER_URL: 'https://abenteuerweltchen.github.io/weihnachtspost/',

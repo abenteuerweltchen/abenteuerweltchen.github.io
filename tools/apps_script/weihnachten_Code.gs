@@ -15,7 +15,7 @@
  */
 var CONFIG = {
   TOKEN: '__TOKEN__',                                   // geheimer Schlüssel – muss in Make identisch sein
-  TEMPLATE_ID: '1gAa-zk0q20AYFX8YsgdvCbF7NTQbEj5V',                       // weihnachten_vorlage.pdf (darf verschoben/umbenannt werden, nicht löschen)
+  TEMPLATE_ID: '1hxRev0GjOl99AyhdPhzdxCvladvmLOMF',                       // weihnachten_vorlage.pdf (darf verschoben/umbenannt werden, nicht löschen)
   ANLEITUNG_ID: '1dySFXxVjDKhW7sOmgpXYgdmBnN3e5q20',                     // Anleitung (PDF)
   OUTPUT_FOLDER_ID: '1Afrq-TwLsQ5uvulyVUBl8lFXUSvTvd07', // 02 Auslieferungen (automatisch)
   PRIVATE_FOLDER_ID: '1d4pKrEVg8jHUM_DudDCZ1z6dJNlhSP3n',                  // 01 Produkte › … › Hörspiel (privat)

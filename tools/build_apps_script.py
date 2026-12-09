@@ -5,7 +5,7 @@
 import json, sys
 pid, out, token, tpl, priv = sys.argv[1:6]
 s = json.load(open(f"tools/specs/{pid}.json", encoding="utf-8"))
-personal = [{"nr": b["nr"], "saetze": [[t["v"], t["t"]] for t in b["teile"] if t.get("p")]} for b in s["botschaften"]]
+personal = [{"nr": b["nr"], "saetze": [[t["v"], t["t"]] + ([t["tm"]] if t.get("tm") else []) for t in b["teile"] if t.get("p")]} for b in s["botschaften"]]
 qrs = [dict(b=b["nr"], pos=b["seite"], color=s["qr_farbe"], **b["qr"]) for b in s["botschaften"]]
 voices = {k: v["id"] for k, v in s["voices"].items()}
 prefix = s.get("pdf_prefix") or {"alpaka": "Alpaka-Schatzsuche_", "wald": "Wald-Schatzsuche_", "weihnachten": "Weihnachts-Schatzsuche_"}[pid]

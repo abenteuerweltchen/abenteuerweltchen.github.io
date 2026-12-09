@@ -43,7 +43,8 @@
     {
      "v": "K",
      "p": true,
-     "t": "Ich habe gehört, dass du, {NAME}, die beste Plätzchen-Spürnase weit und breit bist. Kannst du unser Backstuben-Team anführen?"
+     "t": "Ich habe gehört, dass du, {NAME}, die beste Plätzchen-Spürnase weit und breit bist. Kannst du unser Backstuben-Team anführen?",
+     "tm": "Ich habe gehört, dass ihr, {NAME}, die besten Plätzchen-Spürnasen weit und breit seid. Könnt ihr unser Backstuben-Team anführen?"
     },
     {
      "v": "K",
@@ -223,5 +224,6 @@
    }
   }
  ],
- "qr_farbe": "#b8402f"
+ "qr_farbe": "#b8402f",
+ "familie": true
 }

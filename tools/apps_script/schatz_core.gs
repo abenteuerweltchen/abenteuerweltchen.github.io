@@ -16,6 +16,8 @@ function cleanName_(raw) {
 }
 function cleanGender_(raw) {
   var g = String(raw || '').trim().toLowerCase();
+  if (/^(geschwister|kinder|mehrere)\b/.test(g)) return 'p';   // Mehrzahl: 2–3 Kinder (nur Vorlagen mit Familien-Variante)
+  if (/^familie\b/.test(g)) return 'f';                         // „Familie Müller“
   if (['mädchen', 'maedchen', 'madchen', 'w', 'weiblich', 'girl', 'f', 'female', 'tochter'].indexOf(g) >= 0) return 'w';
   if (['junge', 'm', 'männlich', 'maennlich', 'mannlich', 'boy', 'male', 'sohn'].indexOf(g) >= 0) return 'm';
   throw new Error('BAD_GENDER: Unbekanntes Geschlecht "' + raw + '" (erwartet Junge oder Mädchen)');
@@ -35,14 +37,53 @@ function cleanExtra_(raw, fallback, font) {
   } catch (e) { return fallback; }
 }
 
+/**
+ * Geschwister/Familie (nur Vorlagen mit variants.plural_pages, z. B. Weihnachten):
+ *  Geschlecht „Geschwister: Emma (Mädchen), Ben (Junge), Peter (Junge)“  + Name „Emma, Ben und Peter“
+ *  Geschlecht „Familie“                                                   + Name „Familie Müller“ oder „Müller“
+ * Liefert { name: Anzeigename, kids: [{name, g}] }
+ */
+function gruppe_(rawName, rawGender, g) {
+  var kids = [];
+  if (g === 'f') {
+    var fam = cleanName_(String(rawName || '').replace(/^\s*familie\s+/i, ''));
+    if (Array.from(fam).length > 22) throw new Error('NAME_TOO_LONG: Familienname zu lang (max. 22 Zeichen)');
+    return { name: 'Familie ' + fam, kids: [] };
+  }
+  var liste = String(rawGender || '').replace(/^[^:]*:/, '');
+  var re = /([^,;()]+?)\s*\(\s*(mädchen|maedchen|junge|w|m)\s*\)/gi, m;
+  while ((m = re.exec(liste))) kids.push({ name: cleanName_(m[1]), g: /^(mädchen|maedchen|w)$/i.test(m[2]) ? 'w' : 'm' });
+  if (!kids.length) String(rawName || '').split(/\s*,\s*|\s+und\s+|\s*&\s*|\s*\+\s*/).forEach(function (n) { if (n.trim()) kids.push({ name: cleanName_(n), g: 'm' }); });
+  if (kids.length < 2 || kids.length > 3) throw new Error('BAD_KIDS: 2 oder 3 Kinder erwartet, bekommen: ' + kids.length);
+  kids.forEach(function (k) { if (Array.from(k.name).length > 20) throw new Error('NAME_TOO_LONG: ' + k.name + ' (max. 20 Zeichen)'); });
+  var n = kids.map(function (k) { return k.name; });
+  return { name: n.length === 2 ? n[0] + ' und ' + n[1] : n[0] + ', ' + n[1] + ' und ' + n[2], kids: kids };
+}
+
 /** @param extra  optional {oma, opa, …}: füllt Platzhalter {oma}/{opa} in den Slots (Standard „Oma“/„Opa“) */
 function personalizeSchatz(tplBytes, rawName, rawGender, qrs, extra) {
-  var name = cleanName_(rawName), gender = cleanGender_(rawGender);
+  var gender = cleanGender_(rawGender), mehr = gender === 'p' || gender === 'f';
   var bytes = tplBytes instanceof Uint8Array ? tplBytes : Uint8Array.from(tplBytes, function (b) { return b & 255; });
   var data = readData_(bytes), font = data.font;
+  if (mehr && !data.variants.plural_pages) throw new Error('BAD_GENDER: Geschwister/Familie gibt es für dieses Produkt nicht');
+  var grp = mehr ? gruppe_(rawName, rawGender, gender) : null;
+  var name = mehr ? grp.name : cleanName_(rawName);
   var missing = Array.from(name).filter(function (ch) { return !font.glyphs[ch]; });
   if (missing.length) throw new Error('UNSUPPORTED_CHAR: Zeichen nicht in der Schrift: ' + missing.join(' '));
   var vals = { name: name, oma: cleanExtra_((extra || {}).oma, 'Oma', font), opa: cleanExtra_((extra || {}).opa, 'Opa', font) };
+  var slotList = data.slots;
+  if (mehr) {
+    var T = data.plural_texts || {}, ersetzt = {};
+    (data.plural_slots || []).forEach(function (sl) { ersetzt[sl.page] = true; });
+    slotList = data.slots.filter(function (sl) { return !ersetzt[sl.page]; }).concat(data.plural_slots || []);
+    for (var ki = 0; ki < 3; ki++) {
+      var kid = grp.kids[ki], w = kid && kid.g === 'w' ? 1 : 0;
+      vals['k' + (ki + 1)] = kid ? kid.name : '';                                         // Ausweis: Name oder leer
+      vals['z' + (ki + 1)] = kid ? kid.name : (T.strich || '');                           // Urkunde: Name oder Strich
+      vals['a' + (ki + 1)] = kid || (gender === 'f' && ki === 0) ? (T.chef || ['', ''])[w] : (T.standard || '');
+      vals['u' + (ki + 1)] = (T.meister || ['', ''])[w];
+    }
+  }
 
   var tail = asciiSlice_(bytes, Math.max(0, bytes.length - 2048), bytes.length);
   var prev = parseInt(/startxref\s+(\d+)\s+%%EOF\s*$/.exec(tail)[1], 10);
@@ -51,13 +92,14 @@ function personalizeSchatz(tplBytes, rawName, rawGender, qrs, extra) {
 
   var order = [];
   for (var p = 1; p <= data.variants.base_pages; p++) {
-    var alt = gender === 'w' ? data.variants.girl_pages[String(p)] : null;
+    var alt = mehr ? data.variants.plural_pages[String(p)] : gender === 'w' ? data.variants.girl_pages[String(p)] : null;
     order.push((alt || p) - 1);
   }
 
   var ops = {};
-  data.slots.forEach(function (slot) {
-    var segText = function (seg) { return seg.text.replace(/\{(name|oma|opa)\}/g, function (_, k) { return vals[k]; }); };
+  slotList.forEach(function (slot) {
+    var segText = function (seg) { return seg.text.replace(/\{(name|oma|opa|[kzau][1-3])\}/g, function (_, k) { return vals[k] || ''; }); };
+    if (!slot.segments.some(function (seg) { return segText(seg).trim(); })) return;      // leerer Platz (z. B. kein 3. Kind)
     var widthAt = function (scale) {
       return slot.segments.reduce(function (w, seg, i) {
         var l = layout_(font, segText(seg), seg.size * scale, seg.tracking_em, seg.kern);

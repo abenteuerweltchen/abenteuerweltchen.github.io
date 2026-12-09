@@ -81,13 +81,13 @@ function bestellung_(p) {
 }
 
 function audioJobs_(name, gender) {
-  var girl = gender === 'w';
+  var girl = gender === 'w', mehr = gender === 'p' || gender === 'f';   // p = Geschwister, f = Familie: Mehrzahl-Satz (3. Eintrag), falls vorhanden
   var fill = function (t) { return t.replace(/\{NAME\}/g, name).replace(/\{([^{}|]*)\|([^{}|]*)\}/g, function (_, m, w) { return girl ? w : m; }); };
   var jobs = [];
   PERSONAL.forEach(function (b) {
     b.saetze.forEach(function (s, i) {
       jobs.push({ file_name: 'b' + b.nr + '_p' + (i + 1) + '.mp3', voice_id: VOICES[s[0]],
-                  body: { text: fill(s[1]), model_id: CONFIG.AUDIO_MODEL, language_code: 'de' } });
+                  body: { text: fill(mehr && s[2] ? s[2] : s[1]), model_id: CONFIG.AUDIO_MODEL, language_code: 'de' } });
     });
   });
   return jobs;

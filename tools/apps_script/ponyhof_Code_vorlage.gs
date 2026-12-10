@@ -26,7 +26,7 @@ var CONFIG = {
   PDF_PREFIX: 'Mission-Ponyhof_',
   AUDIO_AN: true,                                          // erst nach der Vertonung auf true
   AUDIO_MODEL: 'eleven_v3',
-  VOICES: { leni: 'AnvlJBAqSLDzEevYr9Ap', paula: 'ViKqgJNeCiWZlYgHiAOO', tom: 'MzaJzH0gLKidleb8yHZ2' },                 // ElevenLabs-Stimmen, kommen mit der Vertonung
+  VOICES: { leni: '3BJlzlfZWFVNGCc1ha9m', paula: 'ViKqgJNeCiWZlYgHiAOO', tom: 'MzaJzH0gLKidleb8yHZ2' },                 // ElevenLabs-Stimmen, kommen mit der Vertonung
   KEEP_DAYS: 400,
 };
 var GENDER = {

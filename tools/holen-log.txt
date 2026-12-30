@@ -1,5 +1,3 @@
-OK iwan/src/cover.jpg 899864
-OK iwan/src/posen.png 1501491
-OK iwan/src/schlaf.png 2311577
-OK iwan/src/wong1.png 1325564
-OK iwan/src/wong2.png 1432662
+OK iwan/src/wongs.png 1908876
+OK iwan/src/icons.png 1840692
+OK iwan/src/kinder.png 2104865

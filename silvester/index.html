@@ -74,6 +74,7 @@
 </div>
 <audio id="au" preload="auto" playsinline></audio>
 <script src="config.js?v=202612300118"></script>
+<script>/* Knopf ist hier golden, der gemeinsame Player sagt „grün“ */(function(){var h=document.getElementById("hint");new MutationObserver(function(){var t=h.textContent,n=t.replace("grünen Knopf","goldenen Knopf");if(n!==t)h.textContent=n;}).observe(h,{childList:true,characterData:true,subtree:true});})();</script>
 <script src="../shared/schatz.js?v=202612300118"></script>
 </body>
 </html>

@@ -1,0 +1,195 @@
+{
+ "id": "silvester",
+ "titel": "Pia & Emils Silvester-Countdown",
+ "untertitel": "Die Mini-Silvester-Schatzsuche mit Hörspiel",
+ "voices": {
+  "P": {
+   "id": "1wGZFfkTB5SqH9ePvbjQ",
+   "name": "Spatz Pia",
+   "img": "pia"
+  },
+  "E": {
+   "id": "DaXE5FbieScmZnfgrnGN",
+   "name": "Eichhörnchen Emil",
+   "img": "emil"
+  }
+ },
+ "theme_color": "#1f2f4d",
+ "cover_alt": "Spatz Pia mit Partyhut und Eichhörnchen Emil neben der verschlossenen Partykiste",
+ "karte": "Eure Silvester-Karte",
+ "figuren": "Spatz Pia und Eichhörnchen Emil",
+ "finale": "Die Partykiste ist offen! Frohes neues Jahr 2027! 🎆",
+ "confetti": [
+  "#E3A94B",
+  "#6f9a5b",
+  "#cf4b3a",
+  "#5b86c4",
+  "#FBF1DE"
+ ],
+ "gas": "",
+ "qr_farbe": "#c98a24",
+ "ohne_anleitung": true,
+ "pdf_prefix": "Silvester-Countdown_",
+ "botschaften": [
+  {
+   "nr": 1,
+   "seite": 3,
+   "wer": "P",
+   "bild": "pia",
+   "titel": "Wann ist Kinder-Mitternacht?",
+   "aufgabe": "Ausrechnen, um wie viel Uhr Kinder-Mitternacht ist, und die Zahl auf die Schloss-Karte unter die Uhr schreiben.",
+   "teile": [
+    {
+     "v": "P",
+     "p": true,
+     "t": "[cheerful] Hallo {NAME}! Hier ist Pia, der Spatz!"
+    },
+    {
+     "v": "P",
+     "t": "Heute feiern wir Silvester, und zwar so früh, dass sogar kleine Spatzen noch wach sind. Die Partykiste steht schon bereit. Nur das Schloss ist noch zu. [curious] Emil? Wo sind denn die Zettel mit den Zahlen?"
+    },
+    {
+     "v": "E",
+     "t": "[nervous] Ähm, also, Pia, die hab ich versteckt. Richtig gut versteckt! [sheepish] So gut, dass ich sie selbst nicht mehr finde. Das passiert mir mit meinen Nüssen auch immer!"
+    },
+    {
+     "v": "P",
+     "p": true,
+     "t": "[excited] {NAME}, wir brauchen eure Hilfe!"
+    },
+    {
+     "v": "P",
+     "t": "Bis Mitternacht bleibe ich nämlich nie wach. Darum feiern wir Kinder-Mitternacht! Weit weg von hier, in Bangladesch, beginnt das neue Jahr fünf Stunden früher als bei uns. Schaut mal auf euer Blatt: Auf Emils Uhr ist es gerade fünf Uhr. In zwei Stunden ist Kinder-Mitternacht. Um wie viel Uhr ist das? Schreibt die Zahl auf eure Schloss-Karte, unter die Uhr."
+    },
+    {
+     "v": "E",
+     "t": "[thoughtful] Und der nächste Zettel, hm. Wartet, ich erinnere mich! Ich glaub, ich war dort, wo die Schuhe stehn. Vielleicht könnt ihr da den Zettel sehn!"
+    }
+   ],
+   "qr": {
+    "x": 715.5,
+    "y": 468.44
+   }
+  },
+  {
+   "nr": 2,
+   "seite": 4,
+   "wer": "E",
+   "bild": "emil",
+   "titel": "Emils Glücksbringer",
+   "aufgabe": "Alle Kleeblätter mit vier Blättern zählen und die Zahl unter das Kleeblatt schreiben.",
+   "teile": [
+    {
+     "v": "E",
+     "p": true,
+     "t": "[excited] Juhu, {NAME}! Ihr habt meinen Zettel gefunden!"
+    },
+    {
+     "v": "E",
+     "t": "Schaut mal, ich habe ganz viele Glücksbringer gesammelt: Hufeisen, Marienkäfer und Kleeblätter! Aber Achtung: Nur ein Kleeblatt mit vier Blättern bringt Glück. Wie viele davon findet ihr? Zählt ganz genau! Dann schreibt ihr die Zahl auf eure Schloss-Karte, unter das Kleeblatt."
+    },
+    {
+     "v": "P",
+     "t": "Und wo geht es weiter, Emil?"
+    },
+    {
+     "v": "E",
+     "t": "[thoughtful] Hm, hm, hm. Es war ganz weich und kuschelig warm, mit Kissen und Decke und Teddy im Arm."
+    }
+   ],
+   "qr": {
+    "x": 715.5,
+    "y": 468.44
+   }
+  },
+  {
+   "nr": 3,
+   "seite": 5,
+   "wer": "E",
+   "bild": "lupe",
+   "titel": "Der verdrehte Zettel",
+   "aufgabe": "Spiegel-Spiel spielen, dann den Zettel vor einen Spiegel halten. Die Zahl kommt unter den Spiegel.",
+   "teile": [
+    {
+     "v": "E",
+     "p": true,
+     "t": "Ihr seid ja richtig gut, {NAME}!"
+    },
+    {
+     "v": "E",
+     "t": "[laughs] Hoppla! Diesen Zettel habe ich wohl falsch herum geschrieben. Aber zuerst machen wir uns warm: Stellt euch zu zweit gegenüber. Einer bewegt sich ganz langsam, und der andere macht alles nach, wie ein Spiegelbild. Dann wird getauscht! Und danach haltet ihr meinen Zettel vor einen richtigen Spiegel. Na, wie viele Nüsse liegen in meinem Versteck? Schreibt die Zahl unter den Spiegel auf eurer Schloss-Karte."
+    },
+    {
+     "v": "E",
+     "t": "[shivering] Und dann, brrr, war das kalt! Da brannte ein Licht, doch ist die Tür zu, dann sieht man es nicht."
+    }
+   ],
+   "qr": {
+    "x": 715.5,
+    "y": 468.44
+   }
+  },
+  {
+   "nr": 4,
+   "seite": 6,
+   "wer": "P",
+   "bild": "rakete",
+   "titel": "Raketen-Countdown",
+   "aufgabe": "Aus der Hocke rückwärts zählen und abheben. Die letzte Zahl kommt unter die Rakete.",
+   "teile": [
+    {
+     "v": "P",
+     "p": true,
+     "t": "{NAME}, gleich habt ihr es geschafft!"
+    },
+    {
+     "v": "P",
+     "t": "Bald wird gefeiert! Darum üben wir schon mal den Countdown. Geht alle in die Hocke, ganz klein. Wir zählen zusammen rückwärts, und dabei werdet ihr immer größer. Bereit? Zehn! Neun! Acht! Sieben! Sechs! Fünf! Vier! Drei! Zwei! Eins! [excited] Und abheben! [laughs] Das war super! Jetzt schaut auf euer Blatt: Welche Zahlen fehlen da? Und welche Zahl kommt ganz am Schluss, noch nach der Eins? Schreibt sie unter die Rakete auf eurer Schloss-Karte."
+    },
+    {
+     "v": "E",
+     "t": "[excited] Pia, Pia, ich weiß wieder, wo die Kiste steht! Hier wird man nass von Kopf bis Fuß. Da steht die Kiste mit Neujahrsgruß!"
+    }
+   ],
+   "qr": {
+    "x": 715.5,
+    "y": 468.44
+   }
+  },
+  {
+   "nr": 5,
+   "seite": 8,
+   "wer": "P",
+   "bild": "kiste",
+   "titel": "Die Partykiste",
+   "aufgabe": "Die Zahl auf der Schloss-Karte laut vorlesen und die Kiste öffnen. Danach die Zeitkapsel füllen.",
+   "teile": [
+    {
+     "v": "P",
+     "p": true,
+     "t": "[excited] Geschafft, {NAME}!"
+    },
+    {
+     "v": "P",
+     "t": "Alle vier Zahlen stehen auf eurer Schloss-Karte. Lest sie mal von links nach rechts vor. Merkt ihr etwas? Zweitausendsiebenundzwanzig! Das ist das neue Jahr!"
+    },
+    {
+     "v": "E",
+     "t": "[surprised] Ach sooo! Darum konnte ich mir die Zahlen nicht merken. Die sind ja noch ganz neu!"
+    },
+    {
+     "v": "P",
+     "t": "[laughs] Ach, Emil! Jetzt dürft ihr die Kiste öffnen. Und dann macht jeder von euch eine Zeitkapsel: Malt oder schreibt auf, was in diesem Jahr am schönsten war und was ihr euch wünscht. Rollt das Blatt zusammen und steckt es in ein Glas. Erst am nächsten Silvester macht ihr es wieder auf. Nicht heimlich gucken!"
+    },
+    {
+     "v": "E",
+     "t": "[excited] Und wenn Kinder-Mitternacht ist, zählen wir alle zusammen von zehn rückwärts. Frohes neues Jahr! Und falls ihr zufällig noch Nüsse findet: Das sind meine!"
+    }
+   ],
+   "qr": {
+    "x": 690.75,
+    "y": 74.85
+   }
+  }
+ ]
+}

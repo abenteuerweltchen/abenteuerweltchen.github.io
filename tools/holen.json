@@ -1,110 +1,70 @@
 [
  {
-  "pfad": "ponyhof/audio/v2/s16_open_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1LPjqFy41d3bPWrCfHYyATAZU0P74GUBg&export=download"
+  "pfad": "silvester/audio/b1_2.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/odwbpoluLAwKz2JG1jGi/0votgvex5BPPHBKgqQar/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_Heute%20feiern%20wi_2026-12-30T00%3A06%3A08.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_Heute%2520feiern%2520wi_2026-12-30T00%253A06%253A08.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=81qSAxmWpFFVzHuEWdHjKdnHsLg="
  },
  {
-  "pfad": "ponyhof/audio/v2/s16_close_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1t6xkC_v8at0kPMTz4rsTTO-LLnnWZDu_&export=download"
+  "pfad": "silvester/audio/b1_3.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/RRU1MRSkLvOdcg7zS1zq/VtKU80gKpoGAq9FX6OHp/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_%5Bnervous%5D%20Ahm%2C%20_2026-12-30T00%3A06%3A07.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_%255Bnervous%255D%2520%25C3%2584hm%252C%2520_2026-12-30T00%253A06%253A07.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=cDt9DKjQ-eMM4NVJ5TrrXZMz3RQ="
  },
  {
-  "pfad": "ponyhof/audio/v2/s16_body.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1DEWI-l7B6U4C1h1-aWJjfJ8CP_5bKaNy&export=download"
+  "pfad": "silvester/audio/b1_5.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/m1BHvvmzOARu2ifbLwXu/UWrsFT6K2qhUG7E5TvXR/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_Bis%20Mitternacht_2026-12-30T00%3A06%3A11.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_Bis%2520Mitternacht_2026-12-30T00%253A06%253A11.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=Kf1JyznjNyi456g4Rx3v6CwBTmU="
  },
  {
-  "pfad": "ponyhof/audio/v2/s15_open_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1nRb5stGdiVjf428K3TmXom_g09iuHP9B&export=download"
+  "pfad": "silvester/audio/b1_6.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/7tUlqwSiaO0YcElibmUe/6n25XAKGY8NCa4cYNyvB/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_%5Bthoughtful%5D%20Un_2026-12-30T00%3A06%3A23.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_%255Bthoughtful%255D%2520Un_2026-12-30T00%253A06%253A23.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=_7t4a9-amOYbYgYH57xYB0QCWLQ="
  },
  {
-  "pfad": "ponyhof/audio/v2/s15_close_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1yktAr_Osnc3lvOYMgJjUdm2XpS1CGTgF&export=download"
+  "pfad": "silvester/audio/b2_2.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/rjhVDC2WqIbAsNOqgpRD/QlhHtSiPzaeQvqqDEFKh/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_Schaut%20mal%2C%20ich_2026-12-30T00%3A06%3A21.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_Schaut%2520mal%252C%2520ich_2026-12-30T00%253A06%253A21.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=WXgNeCE5K5MoczZI4XkCpNk7SdI="
  },
  {
-  "pfad": "ponyhof/audio/v2/s15_body.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=10JLy7Zp3-II_ttWAu5PsC9R2ww5PnDxj&export=download"
+  "pfad": "silvester/audio/b2_3.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/FQDE0LyO6ybMttsYxOAC/KIAbRd3YFLDY6vN4GevI/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_Und%20wo%20geht%20es%20_2026-12-30T00%3A06%3A16.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_Und%2520wo%2520geht%2520es%2520_2026-12-30T00%253A06%253A16.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=e6ObWu_JsevCiyWF4CS5ZmSC_OQ="
  },
  {
-  "pfad": "ponyhof/audio/v2/s11_open_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1zCGt6PsewVL_nAslRfWF8T1IIWE2BVt-&export=download"
+  "pfad": "silvester/audio/b2_4.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/0jDNBCoasNIjLMWZfuCT/q22Ni23uxMZIZftMvmQo/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_%5Bthoughtful%5D%20Hm_2026-12-30T00%3A06%3A18.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_%255Bthoughtful%255D%2520Hm_2026-12-30T00%253A06%253A18.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=e8MghOJSfcyoJ996wLCz2Vu_bTg="
  },
  {
-  "pfad": "ponyhof/audio/v2/s11_close_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=16wMtZV_kEMiCbdSuRb4juR2yM5TQjMzn&export=download"
+  "pfad": "silvester/audio/b3_2.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/Nuxwa1lGwlEfoy9OxqXO/EmKw5xKNeeCzhfDM7X2T/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_%5Blaughs%5D%20Hoppla_2026-12-30T00%3A06%3A49.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_%255Blaughs%255D%2520Hoppla_2026-12-30T00%253A06%253A49.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=UY2R52m3n6BijG_Cr0d5YQup2p8="
  },
  {
-  "pfad": "ponyhof/audio/v2/s11_body.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1fNxA1R68pjLTMMwVHf0mXE2LkoSP2v3V&export=download"
+  "pfad": "silvester/audio/b3_3.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/0SgKjOGtvHNYQH8ZLXYB/JOEEqjD9MT0KXaHN4Imo/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_%5Bshivering%5D%20Und_2026-12-30T00%3A06%3A18.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_%255Bshivering%255D%2520Und_2026-12-30T00%253A06%253A18.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=dg1KPusOo78qB5gz_AMmZkflqAs="
  },
  {
-  "pfad": "ponyhof/audio/v2/s09_open_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1H2E4CYS_LiuGp7BMF3cJpzYe1yQGYeJ_&export=download"
+  "pfad": "silvester/audio/b4_2.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/gfoYzuWdSG7tPjoJDdLK/y5uF2WbNOT0YcZupgkyQ/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_Bald%20wird%20gefei_2026-12-30T00%3A06%3A36.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_Bald%2520wird%2520gefei_2026-12-30T00%253A06%253A36.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=2UG3dSRIGUqgRXRuQNEX_7hVWU4="
  },
  {
-  "pfad": "ponyhof/audio/v2/s09_close_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1tOqq7MtTTN4ulHYcSPk2vaMbFUuFA6lC&export=download"
+  "pfad": "silvester/audio/b4_3.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/83E3fBtjWkGS39Yb48rH/h1iAtw4pQpAXpEJjRbQs/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_%5Bexcited%5D%20Pia%2C%20_2026-12-30T00%3A06%3A34.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_%255Bexcited%255D%2520Pia%252C%2520_2026-12-30T00%253A06%253A34.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=pYfUpoeQbWjwKnX78k0vwA3i_dU="
  },
  {
-  "pfad": "ponyhof/audio/v2/s09_body.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1C4qsxRMYJtztIwrpoG1sbFLmQOWi-Z4U&export=download"
+  "pfad": "silvester/audio/b5_2.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/hV3Dheq6XaZrgfF8m6Cv/F1tkr8kGOVQGyVjtLd2M/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_Alle%20vier%20Zahle_2026-12-30T00%3A06%3A35.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_Alle%2520vier%2520Zahle_2026-12-30T00%253A06%253A35.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=sujl10c71EBr9HAA1S4Lzc-MA6Q="
  },
  {
-  "pfad": "ponyhof/audio/v2/s08_open_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1AdtIWRNZ4cS0ZGkeI-j6MAJihhV6AJcp&export=download"
+  "pfad": "silvester/audio/b5_3.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/QfjJfw9xJVI04OcGS690/qmI3IsgWz3qmbYLJhe2S/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_%5Bsurprised%5D%20Ach_2026-12-30T00%3A06%3A27.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_%255Bsurprised%255D%2520Ach_2026-12-30T00%253A06%253A27.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=No9koH2N40wNVM6BBh9BQhv3-eg="
  },
  {
-  "pfad": "ponyhof/audio/v2/s08_close_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1zDA28erd06ds77CIH5BzFO4TQxpyaw6K&export=download"
+  "pfad": "silvester/audio/b5_4.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/VEnBw80Ko7YVqELLZQsH/2vFey2L8l0dY3wrNmDOm/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_%5Blaughs%5D%20Ach%2C%20E_2026-12-30T00%3A06%3A29.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_%255Blaughs%255D%2520Ach%252C%2520E_2026-12-30T00%253A06%253A29.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=o-1lzLgAK7-kLBObue2iKDBIkaM="
  },
  {
-  "pfad": "ponyhof/audio/v2/s08_body.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1nUUEQ8EsqM7S9VilhIHprNKEKjrA9uVF&export=download"
+  "pfad": "silvester/audio/b5_5.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/p54FywLAqyYKzzYLhE4M/kX6afPGnP5GOGnZCKLq0/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_%5Bexcited%5D%20Und%20w_2026-12-30T00%3A06%3A22.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_%255Bexcited%255D%2520Und%2520w_2026-12-30T00%253A06%253A22.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=qgu5gcOCo9s92D5D3MBmwB-TA9s="
  },
  {
-  "pfad": "ponyhof/audio/v2/s07_open_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1A1Qf4z4AFIPjAK5_89pQpPAUDvRU8C3V&export=download"
+  "pfad": "silvester/src/probe_name.mp3",
+  "url": "https://elevenlabsusercontent.com/database/workspace/090510abc78a4550bc49f75ee9ae1767/content_generation/bBogCBwPLcv82T7efeDX/qffMKkjMJNC7PxHcT7ax/content.mp3?response-content-disposition=attachment%3B%20filename%3D%22ElevenLabs_audio_elevenlabs-v3_%5Bcheerful%5D%20Hall_2026-12-30T00%3A06%3A58.mp3%22%3B%20filename%2A%3DUTF-8%27%27ElevenLabs_audio_elevenlabs-v3_%255Bcheerful%255D%2520Hall_2026-12-30T00%253A06%253A58.mp3&Expires=1798682400&KeyName=assets-cdn-key-1&Signature=_394boONicjIe94VEy4bqO3Qchg="
  },
  {
-  "pfad": "ponyhof/audio/v2/s07_close_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1Jrx9BL5jAN93M8U0_Fj2XAn6c6k0A4-C&export=download"
- },
- {
-  "pfad": "ponyhof/audio/v2/s07_body.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=15cAxGDeU7my9tVQjqq1gGaYffeAwS3Nl&export=download"
- },
- {
-  "pfad": "ponyhof/audio/v2/s05_open_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1_DLdRI6h3xP-NqCtE-2ell6YhjiANwln&export=download"
- },
- {
-  "pfad": "ponyhof/audio/v2/s05_close_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1cpdzDm0ENiXck6XLGZ2atgy5J6cmlE42&export=download"
- },
- {
-  "pfad": "ponyhof/audio/v2/s05_body.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1SCMncnpBwr2-6F5C34jtcNBLJO7XTi_K&export=download"
- },
- {
-  "pfad": "ponyhof/audio/v2/s01_open_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1xWlsCVAsnzBS4Woeu_FiDbzdce4NPrYh&export=download"
- },
- {
-  "pfad": "ponyhof/audio/v2/s01_close_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1oTGXaDe9wWUGgteaYXsS-Zca-K4iMIhL&export=download"
- },
- {
-  "pfad": "ponyhof/audio/v2/s01_body.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1BJ0ECn2xDesF-59YQvZpS42_VxuzxFZz&export=download"
- },
- {
-  "pfad": "ponyhof/audio/v2/s00_open_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=16aIu-8WsN1SZiGHY5Yn56BLUEWvB0WCa&export=download"
- },
- {
-  "pfad": "ponyhof/audio/v2/s00_close_neutral.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1l1SmcBW9ub1loAkx1Ts14T1n3mctnH7W&export=download"
- },
- {
-  "pfad": "ponyhof/audio/v2/s00_body.mp3",
-  "url": "https://drive.usercontent.google.com/download?id=1Lv99URsTcYbmHTF8M8Va9rQB3qG1attM&export=download"
+  "pfad": "silvester/src/cover.jpg",
+  "url": "https://export-download.canva.com/Gfijs/DAHfKGGfijs/-1/0/0001-23d6cc2f21b24ab58b352fd80f916534.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUHUDZHV36Y%2F20261229%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261229T062612Z&X-Amz-Expires=67357&X-Amz-Signature=38568d3f909763730b7a66d8f0af98c3e63cd416972ecba2859a55c989f54343&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Wed%2C%2030%20Dec%202026%2001%3A08%3A49%20GMT"
  }
 ]

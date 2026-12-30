@@ -1,0 +1,303 @@
+{
+ "id": "iwan",
+ "titel": "Iwans erstes Silvester",
+ "untertitel": "Die Silvester-Schatzsuche mit Hörspiel",
+ "voices": {
+  "W": {
+   "id": "yYTemNXovAWXGGqLADJf",
+   "name": "Chefkoch Wong",
+   "img": "wong1"
+  },
+  "I": {
+   "id": "NT4qTjyuooGOF1bsEK79",
+   "name": "Igel Iwan",
+   "img": "jubel"
+  }
+ },
+ "theme_color": "#1f2a48",
+ "cover_alt": "Der gähnende Igel Iwan mit Schlafmütze und Chefkoch Wong mit einer Glocke in der festlich geschmückten Silvesterküche",
+ "karte": "Eure Silvester-Karte",
+ "figuren": "Chefkoch Wong und Igel Iwan",
+ "finale": "Iwan ist wach! Frohes neues Jahr! 🎆",
+ "confetti": [
+  "#E3A94B",
+  "#6f9a5b",
+  "#cf4b3a",
+  "#5b86c4",
+  "#FBF1DE"
+ ],
+ "gas": "",
+ "qr_farbe": "#2e3a46",
+ "ohne_anleitung": true,
+ "pdf_prefix": "Silvester-Schatzsuche_",
+ "modell": "eleven_v4",
+ "botschaften": [
+  {
+   "nr": 1,
+   "seite": 3,
+   "wer": "W",
+   "bild": "gaehn",
+   "titel": "Ein Igel, der nicht schlafen will",
+   "aufgabe": "Wachmacher-Ausweise ausschneiden, Namen und Weckruf eintragen. Dann alle zusammen laut den Weckruf rufen!",
+   "teile": [
+    {
+     "v": "W",
+     "p": true,
+     "t": "Hallo {NAME}!"
+    },
+    {
+     "v": "W",
+     "t": "Ich bin Chefkoch Wong. Heute koche ich das große Silvesteressen. Und ratet mal, wer eben an meine Küchentür geklopft hat!"
+    },
+    {
+     "v": "I",
+     "t": "[excited] Ich! Iwan, der Igel! Eigentlich halte ich gerade Winterschlaf. Aber alle reden von Silvester, und ich hab es immer verschlafen. Jedes Jahr! Heute bleibe ich wach. [sleepy] Ganz be… [snoring]"
+    },
+    {
+     "v": "W",
+     "t": "Iwan?"
+    },
+    {
+     "v": "I",
+     "t": "[startled] Hä? Ich bin wach!"
+    },
+    {
+     "v": "W",
+     "p": true,
+     "t": "{NAME}, ich habe gehört, dass du besonders aufgeweckt bist. Kannst du unser Wachmacher-Team anführen?",
+     "tm": "{NAME}, ich habe gehört, dass ihr besonders aufgeweckt seid. Könnt ihr unser Wachmacher-Team anführen?"
+    },
+    {
+     "v": "W",
+     "t": "Allein schafft Iwan das nie! Zuerst braucht jeder von euch einen Wachmacher-Ausweis."
+    }
+   ],
+   "qr": {
+    "x": 102.75,
+    "y": 48.96,
+    "s": 78.0
+   }
+  },
+  {
+   "nr": 2,
+   "seite": 7,
+   "wer": "W",
+   "bild": "tanz",
+   "titel": "Aufwachen, Iwan!",
+   "aufgabe": "Wild tanzen, und wenn die Musik stoppt, stehen bleiben wie Statuen. Danach gibt es einen Buchstaben.",
+   "teile": [
+    {
+     "v": "W",
+     "p": true,
+     "t": "Sehr gut, {NAME}!"
+    },
+    {
+     "v": "W",
+     "t": "Jetzt seid ihr echte Wachmacher. Aber schaut euch Iwan an. Er schläft schon im Stehen."
+    },
+    {
+     "v": "I",
+     "t": "[sleepy] Gar nicht wahr! Ich ruhe nur meine Augen aus."
+    },
+    {
+     "v": "W",
+     "t": "Da hilft Musik. Tanzt mit ihm, so wild ihr könnt! Aber wenn die Musik stoppt, ist er wieder eingenickt. Dann bleibt ihr stehen wie Statuen, bis es weitergeht. Danach bekommt ihr einen Buchstaben. Hebt ihn gut auf, ihr braucht ihn später!"
+    }
+   ],
+   "qr": {
+    "x": 50.25,
+    "y": 59.46,
+    "s": 78.0
+   }
+  },
+  {
+   "nr": 3,
+   "seite": 9,
+   "wer": "I",
+   "bild": "nasch",
+   "titel": "Wer hat genascht?",
+   "aufgabe": "Den Tisch genau anschauen und alles merken. Dann kommt das Tuch darüber. Was fehlt?",
+   "teile": [
+    {
+     "v": "I",
+     "p": true,
+     "t": "Puh, {NAME}!"
+    },
+    {
+     "v": "I",
+     "t": "[out of breath] Tanzen macht wach. [excited] Und hungrig!"
+    },
+    {
+     "v": "W",
+     "t": "Moment mal. Eben war mein Tisch noch voll. Jetzt fehlt etwas! Iwan, hast du genascht?"
+    },
+    {
+     "v": "I",
+     "t": "[mumbling with mouth full] Mmpf. Nein."
+    },
+    {
+     "v": "W",
+     "t": "Du hast Krümel an den Stacheln."
+    },
+    {
+     "v": "I",
+     "t": "[sheepish] Oh."
+    },
+    {
+     "v": "W",
+     "t": "Schaut euch meinen Tisch ganz genau an und merkt euch alles. Dann kommt ein Tuch darüber, und Iwan nascht wieder. Was fehlt?"
+    }
+   ],
+   "qr": {
+    "x": 140.25,
+    "y": 51.96,
+    "s": 78.0
+   }
+  },
+  {
+   "nr": 4,
+   "seite": 11,
+   "wer": "W",
+   "bild": "sucht",
+   "titel": "Wo klingelt es?",
+   "aufgabe": "Ganz leise sein und den versteckten Wecker nur mit den Ohren finden.",
+   "teile": [
+    {
+     "v": "I",
+     "p": true,
+     "t": "{NAME}, ich hab eine Idee!"
+    },
+    {
+     "v": "I",
+     "t": "[proud] Ich habe mir einen Wecker gestellt. Dann kann ich gar nicht einschlafen."
+    },
+    {
+     "v": "W",
+     "t": "Das ist klug, Iwan. Wo ist er denn?"
+    },
+    {
+     "v": "I",
+     "t": "Den hab ich gut versteckt. Damit ihn keiner ausmacht! [sheepish] Nur weiß ich nicht mehr, wo."
+    },
+    {
+     "v": "W",
+     "t": "Dann hilft nur eins: Seid ganz leise und spitzt die Ohren. Hört ihr ihn klingeln?"
+    }
+   ],
+   "qr": {
+    "x": 50.25,
+    "y": 59.46,
+    "s": 78.0
+   }
+  },
+  {
+   "nr": 5,
+   "seite": 13,
+   "wer": "W",
+   "bild": "dampf",
+   "titel": "Wongs Glücks-Dumplings",
+   "aufgabe": "Einen Wunsch malen oder schreiben und in den Papier-Dumpling falten. Verschenkt wird er erst nachher!",
+   "teile": [
+    {
+     "v": "W",
+     "p": true,
+     "t": "Danke, {NAME}!"
+    },
+    {
+     "v": "W",
+     "t": "Der Wecker ist gefunden. Setzt euch, jetzt wird es gemütlich. Zu Silvester mache ich Glücks-Dumplings. In jedem steckt ein guter Wunsch."
+    },
+    {
+     "v": "I",
+     "t": "[curious] Kann man die essen?"
+    },
+    {
+     "v": "W",
+     "t": "Diese nicht, Iwan. Die sind aus Papier. Malt oder schreibt einen Wunsch für jemanden, der heute mitspielt. Dann faltet ihr ihn ein. Verschenkt wird er erst nachher!"
+    },
+    {
+     "v": "I",
+     "t": "[sleepy] Ich wünsch mir … [snoring]"
+    }
+   ],
+   "qr": {
+    "x": 137.25,
+    "y": 50.46,
+    "s": 78.0
+   }
+  },
+  {
+   "nr": 6,
+   "seite": 16,
+   "wer": "W",
+   "bild": "wong2",
+   "titel": "Iwan ist weg!",
+   "aufgabe": "Die vier Buchstaben zusammenlegen. Welches Wort entsteht? Dort ist Iwan!",
+   "teile": [
+    {
+     "v": "W",
+     "p": true,
+     "t": "{NAME}, kommt schnell!"
+    },
+    {
+     "v": "W",
+     "t": "Gleich beginnt das neue Jahr, und Iwan ist verschwunden! Eben saß er noch auf seinem Stuhl. Ihr habt doch vier Buchstaben gesammelt. Legt sie zusammen. Dann wisst ihr, wo er ist."
+    },
+    {
+     "v": "I",
+     "t": "[snoring] Chrrr … [snoring] chrrr …"
+    },
+    {
+     "v": "W",
+     "t": "Habt ihr das gehört?"
+    }
+   ],
+   "qr": {
+    "x": 50.25,
+    "y": 59.46,
+    "s": 78.0
+   }
+  },
+  {
+   "nr": 7,
+   "seite": 19,
+   "wer": "I",
+   "bild": "jubel",
+   "titel": "Frohes neues Jahr!",
+   "aufgabe": "Laut mitzählen und Iwan wecken! Dann gehört die Schatzkiste euch.",
+   "teile": [
+    {
+     "v": "W",
+     "p": true,
+     "t": "Da liegt er ja, {NAME}!"
+    },
+    {
+     "v": "W",
+     "t": "Und er schläft genau auf der Schatzkiste. Wir wecken ihn alle zusammen. Zählt laut mit! Zehn! Neun! Acht! Sieben! Sechs! Fünf! Vier! Drei! Zwei! Eins!"
+    },
+    {
+     "v": "I",
+     "t": "[startled] Wa… was? Ist es so weit? [excited] Frohes neues Jahr! Ich hab’s geschafft! Mein erstes Silvester!"
+    },
+    {
+     "v": "W",
+     "t": "Das hast du deinen Freunden zu verdanken. Die Kiste gehört euch! Verschenkt jetzt eure Glücks-Dumplings, und holt euch eure Urkunden."
+    },
+    {
+     "v": "I",
+     "p": true,
+     "t": "Danke, {NAME}!"
+    },
+    {
+     "v": "I",
+     "t": "[happy] Ihr seid die besten Wachmacher der Welt. [yawns] Und jetzt … [snoring]"
+    }
+   ],
+   "qr": {
+    "x": 129.75,
+    "y": 48.96,
+    "s": 78.0
+   }
+  }
+ ]
+}

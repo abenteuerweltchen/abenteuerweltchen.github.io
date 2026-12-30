@@ -2,7 +2,7 @@
 window.SCHATZ={
  "id": "iwan",
  "titel": "Iwans erstes Silvester",
- "gas": "",
+ "gas": "https://script.google.com/macros/s/AKfycbwdDuxxJSFqntUUPRXR9NpUj556tVOQ7hdMPmn14bFri07NLTx-Wn44GGAiEBEdRlQU/exec",
  "team": null,
  "finale": "Iwan ist wach! Frohes neues Jahr! 🎆",
  "confetti": [
